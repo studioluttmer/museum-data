@@ -5,7 +5,7 @@ Een persoonlijke app (mobielvriendelijke web-app, later eventueel als app op de 
 
 ## Waar de data vandaan komt
 - Mijn assistent werkt elke vrijdag rond 9:00 een JSON-bestand bij in mijn GitHub-repository.
-- Bestand: `data.json` in de repo `studioluttmer/museum-data` (adres volgt). De app haalt de "raw"-versie op, bijvoorbeeld `https://raw.githubusercontent.com/studioluttmer/museum-data/main/data.json`.
+- Bestand: `data.json` in de repo `<mijn-github-naam>/museum-data` (adres volgt). De app haalt de "raw"-versie op, bijvoorbeeld `https://raw.githubusercontent.com/<mijn-github-naam>/museum-data/main/data.json`.
 - De app leest dit bestand alleen. Hij past het niet zelf aan.
 
 ## Opbouw van data.json
@@ -125,3 +125,12 @@ Lege velden (`beschrijving`, `bron`) worden weggelaten. `tentoonstelling_id` sta
 - Kwaliteit: alleen geverifieerde URL's, minimaal 800 px breed (600 px als er niets beters is), foto's van 1200 px of breder eerst. Geen logo's, iconen, placeholders of tekstposters als er iets beters is. Dubbele foto's worden eruit gehaald (zelfde URL, zelfde bestandsnaam of bijna-identiek beeld).
 - Sommige musea hebben minder dan 6 foto's. Dan was er online niet meer bruikbaar beeld te vinden; ze zijn niet aangevuld met verzonnen of ongeschikte URL's.
 - **App:** gebruik `fotos_overzicht` voor de museumkaart en `fotos` in de tentoonstellingsdetails. Toon `credit` klein bij de foto. Laad foto's lazy, want het zijn grote bestanden; schaal ze in de app.
+
+## Aanvullende velden (toelichting, bijgewerkt 04-12-2026; geen schemawijziging)
+Deze velden staan al in data.json en zijn optioneel:
+- `tentoonstellingen[].toegevoegd_in`: datum (JJJJ-MM-DD) van de update waarin de tentoonstelling is toegevoegd, of een batchnaam. Handig voor een "nieuw"-markering.
+- `tentoonstellingen[].looptijd_tekst`: looptijd zoals de bron die schrijft (museumsite, of museum.nl als `bron_bevestigd_op_eigen_site` false is).
+- `tentoonstellingen[].bron_bevestigd_op_eigen_site`: true als titel en data op de eigen museumsite zijn bevestigd; false als ze alleen van museum.nl komen (dan kan de datum afwijken van de museumsite).
+- `tentoonstellingen[].museumnl_url`: pagina op museum.nl.
+- Zonder `startdatum`/`einddatum` (bijv. "vanaf april/mei 2027") is de datum nog niet bekend; toon dan `looptijd_tekst`.
+- `status` wordt elke vrijdag opnieuw afgeleid van de data: "afgelopen" zodra de einddatum voorbij is, "binnenkort" vóór de start, "nieuw" voor tentoonstellingen die in de laatste ~2 weken zijn gestart.

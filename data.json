@@ -1,5 +1,5 @@
 {
-  "laatst_bijgewerkt": "2026-11-27T09:30:00+01:00",
+  "laatst_bijgewerkt": "2026-12-04T09:30:00+01:00",
   "herkomst": {
     "plaats": "Amersfoort",
     "vervoer": "auto"
@@ -24,22 +24,6 @@
       "reistijd_bron": "OSRM (router.project-osrm.org), vanaf Amersfoort Centraal, zonder file; geocode via Nominatim/OpenStreetMap",
       "fotos_overzicht": [
         {
-          "url": "https://www.rijksmuseum.nl/assets/0eb00f2c-75e9-40ce-b193-51b9b8791f11?w=1200&h=630&fx=2812&fy=1875&c=d43c3fbc9faddcaa8d3c5fa74fd7e079c599e5bc46863ff67ffd4bcf7abdb994",
-          "tentoonstelling_id": "rijksmuseum-in-de-prentenkabinetten-van-het-rijksmuseum",
-          "bron": "https://www.rijksmuseum.nl/nl/zien-en-doen/tentoonstellingen/in-de-prentenkabinetten-van-het-rijksmuseum",
-          "credit": "Rijksmuseum (rijksmuseum.nl)",
-          "breedte": 1200,
-          "hoogte": 630
-        },
-        {
-          "url": "https://www.rijksmuseum.nl/assets/19c5295e-cace-42fb-ab6c-c6a0e40a24cc?w=2131&h=1080&fx=2732&fy=4096&c=763096632a6634db3504711058f0762be75e418b917a3def9aa897d472a7be92",
-          "tentoonstelling_id": "rijksmuseum-in-de-prentenkabinetten-van-het-rijksmuseum",
-          "bron": "https://www.rijksmuseum.nl/nl/zien-en-doen/tentoonstellingen/in-de-prentenkabinetten-van-het-rijksmuseum",
-          "credit": "Rijksmuseum (rijksmuseum.nl)",
-          "breedte": 2131,
-          "hoogte": 1080
-        },
-        {
           "url": "https://www.rijksmuseum.nl/assets/1efbec60-a7b3-4a25-a0a0-85fabcf25c9e?w=1200&h=630&fx=5824&fy=2152&c=298b663ebd563d848331c47c72a49988908812b45f3578eb2c1d5e8cebfe2923",
           "tentoonstelling_id": "rijksmuseum-document-nederland-nieuwe-energie",
           "bron": "https://www.rijksmuseum.nl/nl/zien-en-doen/tentoonstellingen/document-nederland-nieuwe-energie",
@@ -57,6 +41,14 @@
           "hoogte": 1080
         },
         {
+          "url": "https://www.rijksmuseum.nl/assets/3f25c323-aad0-4968-a9d1-b7f6cf0d2fef?w=1920&h=1080&fx=1225&fy=2559&c=9bf424f2a23e6bb08de5ef2ff537e2fa8b6aa0a1afe314f42c4b538da408a2d6",
+          "tentoonstelling_id": "rijksmuseum-document-nederland-nieuwe-energie",
+          "bron": "https://www.rijksmuseum.nl/nl/zien-en-doen/tentoonstellingen/document-nederland-nieuwe-energie",
+          "credit": "Rijksmuseum (rijksmuseum.nl)",
+          "breedte": 1920,
+          "hoogte": 1080
+        },
+        {
           "url": "https://www.rijksmuseum.nl/assets/f429e5a9-a6c5-4fc9-a79b-6ac944124dab?w=1200&h=630&fx=1713&fy=121&c=e0d495f96f4b4e524981257b5c1b11abc171bbff11b5543837cbed9e549b3eec",
           "tentoonstelling_id": "rijksmuseum-willem-de-kooning-at-work",
           "bron": "https://www.rijksmuseum.nl/nl/zien-en-doen/tentoonstellingen/willem-de-kooning-at-work",
@@ -64,6 +56,14 @@
           "beschrijving": "Beeld uit tentoonstelling ‘Willem de Kooning at work’",
           "breedte": 1200,
           "hoogte": 630
+        },
+        {
+          "url": "https://www.rijksmuseum.nl/assets/a1d1c1c5-1cc8-48f9-b1ff-20c5692fb784?w=1920&h=1080&fx=4140&fy=2160&c=27b9b210bbc38a43592a50be59bd8f2e764098f4bf6fe3a62ec12b02e0c6f5fd",
+          "tentoonstelling_id": "rijksmuseum-willem-de-kooning-at-work",
+          "bron": "https://www.rijksmuseum.nl/nl/zien-en-doen/tentoonstellingen/willem-de-kooning-at-work",
+          "credit": "Rijksmuseum (rijksmuseum.nl)",
+          "breedte": 1920,
+          "hoogte": 1080
         },
         {
           "url": "https://cdn.museum.nl/assets/203adfd4-7fc2-434a-8089-8b7dcf91d16c?w=800&h=600&c=891e4fec65e6245cea9fb1e9ab1f746106fcbaef8d414e89fa1980b053069f20",
@@ -258,15 +258,6 @@
           "hoogte": 2000
         },
         {
-          "url": "https://cdn.museum.nl/assets/5644a338-8b6d-4a50-8a93-64cfa4b55331?w=1920&c=5791510a46bec846f903d335aceb773a58e79f8b7494ace75dd2b683dd3aa807",
-          "tentoonstelling_id": "foam-keerthana-kunnath-not-what-you-saw",
-          "bron": "https://www.foam.org/programme",
-          "credit": "Foam Fotografiemuseum (foam.org)",
-          "beschrijving": "Beeld uit tentoonstelling ‘Keerthana Kunnath – Not What You Saw’",
-          "breedte": 1920,
-          "hoogte": 2400
-        },
-        {
           "url": "https://cdn.museum.nl/assets/8ac7d3a2-f1a6-428c-b81a-a237e09406d2?w=1920&x=0&y=226&cropWidth=1094&cropHeight=547&c=fab25301854b67a66bfe1e2be0f5afe578860de0b83723d38de4eced1412458c",
           "tentoonstelling_id": "foam-myriam-boulos-a-collective-diary-sexual-fantasies",
           "bron": "https://www.foam.org/programme",
@@ -292,6 +283,14 @@
           "beschrijving": "We verbinden verschillende visies en perspectieven die iedereen uitnodigen om te verkennen.",
           "breedte": 3000,
           "hoogte": 2000
+        },
+        {
+          "url": "https://cdn.museum.nl/assets/b6aa0a55-e67c-46f8-8621-332c157e64b6?w=3000&c=238a0e0bd1641353c416e9f887b4600a966f191ff51d9a4eee39a2aa06f43a16",
+          "tentoonstelling_id": null,
+          "bron": "https://www.museum.nl/nl/foam-fotografiemuseum-amsterdam",
+          "credit": "museum.nl / Foam Fotografiemuseum",
+          "breedte": 1228,
+          "hoogte": 1795
         }
       ]
     },
@@ -559,22 +558,22 @@
           "hoogte": 2868
         },
         {
-          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Christiaan%20de%20Wet%20statue%202012.JPG?width=1600",
-          "tentoonstelling_id": "kunstmuseum-dh-tentoon-gesteld",
-          "bron": "https://commons.wikimedia.org/wiki/File:Christiaan%20de%20Wet%20statue%202012.JPG",
-          "credit": "Wikimedia Commons (maker en licentie: zie bestandspagina)",
-          "beschrijving": "Monument Christiaan de Wet – Joseph Mendes da Costa · Wikimedia Commons",
+          "url": "https://cdn.museum.nl/assets/f90552d6-fdc0-40c2-8055-73875d9cd67d?w=1920&c=efb1b2f144457d858233b0353afa1207402b60dc341a5b6f98ce207963becc9d",
+          "tentoonstelling_id": "kunstmuseum-dh-blauw-van-jou-de-magie-van-delfts-aardewerk",
+          "bron": "https://www.kunstmuseum.nl/nl",
+          "credit": "Kunstmuseum Den Haag (kunstmuseum.nl)",
+          "beschrijving": "Beeld uit tentoonstelling ‘Blauw van jou – de magie van Delfts aardewerk’",
           "breedte": 1920,
           "hoogte": 2880
         },
         {
-          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leidsebosje%20-%20Heijerman%20Bust%20%281%29.jpg?width=1600",
-          "tentoonstelling_id": "kunstmuseum-dh-tentoon-gesteld",
-          "bron": "https://commons.wikimedia.org/wiki/File:Leidsebosje%20-%20Heijerman%20Bust%20%281%29.jpg",
-          "credit": "Wikimedia Commons (maker en licentie: zie bestandspagina)",
-          "beschrijving": "Heijermans – Joseph Mendes da Costa · Wikimedia Commons",
-          "breedte": 1920,
-          "hoogte": 1277
+          "url": "https://cdn.museum.nl/assets/27736f8b-07af-47bf-9a4f-d27466c2f2e4?w=3000&x=0&y=37&cropWidth=5362&cropHeight=3574&c=2a8289570dcf4aa16ac5f2fc94c80d7cb907b8027150f985185aa05a1041bffb",
+          "tentoonstelling_id": null,
+          "bron": "https://www.museum.nl/nl/kunstmuseum-den-haag",
+          "credit": "museum.nl / Kunstmuseum Den Haag",
+          "beschrijving": "Spidercouple Louise Bourgeois",
+          "breedte": 3000,
+          "hoogte": 2000
         }
       ]
     },
@@ -822,24 +821,6 @@
       "reistijd_bron": "OSRM (router.project-osrm.org), vanaf Amersfoort Centraal, zonder file; geocode via Nominatim/OpenStreetMap",
       "fotos_overzicht": [
         {
-          "url": "https://cdn.museum.nl/assets/09be6184-5454-4105-b06b-88781ddc9f64?w=1920&c=ea9da9c3113475f5249cc4d91ae048feb8280cf5daaa710925c5f1da274bbe71",
-          "tentoonstelling_id": "kroller-muller-ruimtereis",
-          "bron": "https://www.krollermuller.nl/nl/nu-te-doen/tentoonstellingen/ruimtereis",
-          "credit": "Kröller-Müller Museum (krollermuller.nl)",
-          "beschrijving": "Beeld uit tentoonstelling ‘Ruimtereis’",
-          "breedte": 1920,
-          "hoogte": 1280
-        },
-        {
-          "url": "https://museumplatform.b-cdn.net/images/ex28vlu5/production/06e7ab2b7430442fd47334c0a9f904394897d0dc-2144x3000.jpg?w=3840&auto=format",
-          "tentoonstelling_id": "kroller-muller-ruimtereis",
-          "bron": "https://www.krollermuller.nl/nl/nu-te-doen/tentoonstellingen/ruimtereis",
-          "credit": "Kröller-Müller Museum (krollermuller.nl)",
-          "beschrijving": "Beeld uit tentoonstelling ‘Ruimtereis’",
-          "breedte": 3840,
-          "hoogte": 5373
-        },
-        {
           "url": "https://museumplatform.b-cdn.net/images/ex28vlu5/production/6fd96f60c380e03c0dc339a1540473671f812029-2283x3425.jpg?w=3840&auto=format",
           "tentoonstelling_id": "kroller-muller-ruud-kuijer",
           "bron": "https://www.krollermuller.nl/nl/nu-te-doen/tentoonstellingen/ruud-kuijer",
@@ -849,6 +830,15 @@
           "hoogte": 5761
         },
         {
+          "url": "https://museumplatform.b-cdn.net/images/ex28vlu5/production/93ca9ab20f64c7c8d860f741672d5d554e1c611e-3425x2793.jpg?w=3840&auto=format",
+          "tentoonstelling_id": "kroller-muller-ruud-kuijer",
+          "bron": "https://www.krollermuller.nl/nl/nu-te-doen/tentoonstellingen/ruud-kuijer",
+          "credit": "Kröller-Müller Museum (krollermuller.nl)",
+          "beschrijving": "Beeld uit tentoonstelling ‘Ruud Kuijer’",
+          "breedte": 3840,
+          "hoogte": 3131
+        },
+        {
           "url": "https://museumplatform.b-cdn.net/images/ex28vlu5/production/486ad069fe5bd06bdb595489d443a9e207d10114-4500x3000.jpg?w=3840&auto=format",
           "tentoonstelling_id": "kroller-muller-gilbert-george-drifters",
           "bron": "https://www.krollermuller.nl/nl/nu-te-doen/tentoonstellingen/gilbert-and-george-drifters",
@@ -856,6 +846,14 @@
           "beschrijving": "Beeld uit tentoonstelling ‘Gilbert & George. Drifters’",
           "breedte": 3840,
           "hoogte": 2560
+        },
+        {
+          "url": "https://cdn.sanity.io/images/ex28vlu5/production/ade2dc44fcdb579f3e891546beb5928709742c07-1600x742.png?rect=905,47,514,454&w=1200",
+          "tentoonstelling_id": "kroller-muller-gilbert-george-drifters",
+          "bron": "https://www.krollermuller.nl/nl/nu-te-doen/tentoonstellingen/gilbert-and-george-drifters",
+          "credit": "Kröller-Müller Museum (krollermuller.nl)",
+          "breedte": 1200,
+          "hoogte": 1060
         },
         {
           "url": "https://cdn.sanity.io/images/ex28vlu5/production/0cd5ab00921782e54270190ca3b940f34b0763a3-4000x4881.jpg?w=1200",
@@ -2690,54 +2688,54 @@
       "reistijd_bron": "OSRM (router.project-osrm.org), vanaf Amersfoort Centraal, zonder file; geocode via Nominatim/OpenStreetMap",
       "fotos_overzicht": [
         {
-          "url": "https://cdn.museum.nl/assets/4da16999-4dc2-44bc-b339-e542b9def4e3?w=1920&c=8b0914799ac7a332f29900d0b105b2387ffd166f0d318b4270a4725c217760fc",
-          "tentoonstelling_id": "fotomuseum-hilversum-world-press-photo-2026",
-          "bron": "https://www.museum.nl/nl/fotomuseum-hilversum/tentoonstelling/world-press-photo-2026",
+          "url": "https://cdn.museum.nl/assets/f5a576c4-cf33-4d44-b40c-081fe4a2219b?w=1920&c=b583f6b15195b044f5603aac6d578a5ebf39fdf48555bb5c4cc7b6413ba3ab33",
+          "tentoonstelling_id": "fotomuseum-hilversum-blos-een-ontmoeting-in-kleur-textiel-en-fotografi",
+          "bron": "https://www.museum.nl/nl/fotomuseum-hilversum/tentoonstelling/blos-een-ontmoeting-in-kleur-textiel-en-fotografie",
           "credit": "Fotomuseum Hilversum (museum.nl)",
-          "beschrijving": "Beeld uit tentoonstelling ‘World Press Photo 2026’",
-          "breedte": 1620,
-          "hoogte": 1080
+          "beschrijving": "Beeld uit tentoonstelling ‘BLOS – Een ontmoeting in kleur, textiel en fotografie’",
+          "breedte": 1518,
+          "hoogte": 1130
         },
         {
           "url": "https://cdn.museum.nl/assets/a7455fed-698b-402e-8f21-f2018d5981ce?w=800&h=600&c=81c367c9840706c493d63d4a693e43905526372cfe2916fa1a906c7199f0be62",
-          "tentoonstelling_id": "fotomuseum-hilversum-world-press-photo-2026",
-          "bron": "https://www.museum.nl/nl/fotomuseum-hilversum/tentoonstelling/world-press-photo-2026",
+          "tentoonstelling_id": "fotomuseum-hilversum-blos-een-ontmoeting-in-kleur-textiel-en-fotografi",
+          "bron": "https://www.museum.nl/nl/fotomuseum-hilversum/tentoonstelling/blos-een-ontmoeting-in-kleur-textiel-en-fotografie",
           "credit": "Fotomuseum Hilversum (museum.nl)",
           "breedte": 800,
           "hoogte": 600
         },
         {
-          "url": "https://cdn.museum.nl/assets/f5a576c4-cf33-4d44-b40c-081fe4a2219b?w=800&h=600&c=40af99baa67423fa124898d01b2422b133017a8c60f54a8cac3f0cf36f91b675",
-          "tentoonstelling_id": "fotomuseum-hilversum-world-press-photo-2026",
-          "bron": "https://www.museum.nl/nl/fotomuseum-hilversum/tentoonstelling/world-press-photo-2026",
+          "url": "https://cdn.museum.nl/assets/4da16999-4dc2-44bc-b339-e542b9def4e3?w=800&h=600&c=1e29a0fbd3ce6e0c4909b777c6f011aa2627c21fec812ce81800bd8f94cb05ff",
+          "tentoonstelling_id": "fotomuseum-hilversum-blos-een-ontmoeting-in-kleur-textiel-en-fotografi",
+          "bron": "https://www.museum.nl/nl/fotomuseum-hilversum/tentoonstelling/blos-een-ontmoeting-in-kleur-textiel-en-fotografie",
           "credit": "Fotomuseum Hilversum (museum.nl)",
           "breedte": 800,
           "hoogte": 600
         },
         {
           "url": "https://cdn.museum.nl/assets/94768d2f-4193-4a06-85af-9663104cb4d9?w=800&h=600&c=013d9c04290b6fb0803eee9f72bdd8397904c8e171a2bf8bf3ef19880c0be5e8",
-          "tentoonstelling_id": "fotomuseum-hilversum-world-press-photo-2026",
-          "bron": "https://www.museum.nl/nl/fotomuseum-hilversum/tentoonstelling/world-press-photo-2026",
+          "tentoonstelling_id": "fotomuseum-hilversum-blos-een-ontmoeting-in-kleur-textiel-en-fotografi",
+          "bron": "https://www.museum.nl/nl/fotomuseum-hilversum/tentoonstelling/blos-een-ontmoeting-in-kleur-textiel-en-fotografie",
           "credit": "Fotomuseum Hilversum (museum.nl)",
           "breedte": 800,
           "hoogte": 600
         },
         {
           "url": "https://cdn.museum.nl/assets/8dfa32b0-251d-4b17-8dd4-ffe870521215?w=800&h=600&c=7f2638c7cb4b3e43ee3091e5dc656358037c0237962e1673d5abea74d18d9d7a",
-          "tentoonstelling_id": "fotomuseum-hilversum-world-press-photo-2026",
-          "bron": "https://www.museum.nl/nl/fotomuseum-hilversum/tentoonstelling/world-press-photo-2026",
+          "tentoonstelling_id": "fotomuseum-hilversum-blos-een-ontmoeting-in-kleur-textiel-en-fotografi",
+          "bron": "https://www.museum.nl/nl/fotomuseum-hilversum/tentoonstelling/blos-een-ontmoeting-in-kleur-textiel-en-fotografie",
           "credit": "Fotomuseum Hilversum (museum.nl)",
           "breedte": 800,
           "hoogte": 600
         },
         {
-          "url": "https://cdn.museum.nl/assets/8c3e7666-8ff6-4584-8bc9-86185bb36ebf?w=800&h=600&c=9f216b140a4538ec22f614e23bc0c8fbd585a172eccaa07f7de6240a74001e90",
-          "tentoonstelling_id": "fotomuseum-hilversum-world-press-photo-2026",
-          "bron": "https://www.museum.nl/nl/fotomuseum-hilversum/tentoonstelling/world-press-photo-2026",
+          "url": "https://cdn.museum.nl/assets/893757c1-d5c1-4733-b109-1d935878bb0e?w=1200&c=4820a3180a7aa890db09c8da26c1e1f3bf5a7adec8c8e94778509a9c2edfbc79",
+          "tentoonstelling_id": "fotomuseum-hilversum-so-26-selection-of-dutch-photography",
+          "bron": "https://www.museum.nl/nl/fotomuseum-hilversum/tentoonstelling/so26-selection-of-dutch-photography",
           "credit": "Fotomuseum Hilversum (museum.nl)",
-          "beschrijving": "Slaapkamer van Sinterklaas",
-          "breedte": 800,
-          "hoogte": 600
+          "beschrijving": "Man die lijkt te zweven",
+          "breedte": 1200,
+          "hoogte": 807
         }
       ]
     },
@@ -3224,21 +3222,21 @@
           "hoogte": 600
         },
         {
-          "url": "https://cdn.museum.nl/assets/3b4f6c30-e6a6-4660-a060-51985bee54d0?w=800&h=600&c=e4ee4ac226eb1c55d229f2ad6bbefcc537e7013156bc4bb5556375ead5cbf2a7",
-          "tentoonstelling_id": "nieuwe-instituut-toekomstmakers",
-          "bron": "https://www.museum.nl/nl/nieuwe-instituut/tentoonstelling/toekomstmakers",
-          "credit": "Nieuwe Instituut (museum.nl)",
-          "breedte": 800,
-          "hoogte": 600
+          "url": "https://cdn.museum.nl/assets/da11c100-0fc0-4e15-afe5-d01f8006a381?w=1200&c=97b0c6e0a8688c00285f485bfa20d002d00f0fd8bee81161767cfd49b35a0c85",
+          "tentoonstelling_id": "nieuwe-instituut-prix-de-rome-architectuur-2026-terminal-velocity",
+          "bron": "https://nieuweinstituut.nl/projects/prix-de-rome-architectuur-2026",
+          "credit": "Nieuwe Instituut (nieuweinstituut.nl)",
+          "breedte": 1200,
+          "hoogte": 400
         },
         {
-          "url": "https://cdn.museum.nl/assets/4934c069-d8db-40e1-9c47-ce9751ac6160?w=800&h=600&c=7e457a619acd8c637470635f3a6feb3c1db7bee1a7a0838bc48d146014fd4eea",
-          "tentoonstelling_id": "nieuwe-instituut-toekomstmakers",
-          "bron": "https://www.museum.nl/nl/nieuwe-instituut/tentoonstelling/toekomstmakers",
-          "credit": "Nieuwe Instituut (museum.nl)",
-          "beschrijving": "Interactieve tentoonstellingsruimte met paarse presentatiemeubels, vitrines met trofeeën, meerdere schermen me",
-          "breedte": 800,
-          "hoogte": 600
+          "url": "https://cmsfiles.nieuweinstituut.nl/Derive_portrait_by_Sepideh_Farvardin_af87cf2c6e.jpg",
+          "tentoonstelling_id": "nieuwe-instituut-prix-de-rome-architectuur-2026-terminal-velocity",
+          "bron": "https://nieuweinstituut.nl/projects/prix-de-rome-architectuur-2026",
+          "credit": "Nieuwe Instituut (nieuweinstituut.nl)",
+          "beschrijving": "Dérive (Hedwig van der Linden en Kevin Westerveld), foto Sepideh Farvardin",
+          "breedte": 5064,
+          "hoogte": 7595
         }
       ]
     },
@@ -4563,42 +4561,6 @@
           "hoogte": 600
         },
         {
-          "url": "https://cdn.museum.nl/assets/b2008e92-6ae9-4d71-a65f-b5ac60deb644?w=800&h=600&x=0&y=401&cropWidth=1600&cropHeight=800&c=7009f0f84182971ad39ac32760b5cd27bd5bb0a4b93a73f1f9dcd16dc9f6357c",
-          "tentoonstelling_id": "museum-arnhem-ont-moeten-ontmoet-de-collectie-van-museum-arnhem",
-          "bron": "https://www.museum.nl/nl/museum-arnhem/tentoonstelling/ont-moeten-ontmoet-de-collectie-van-museum-arnhem",
-          "credit": "Museum Arnhem (museum.nl)",
-          "beschrijving": "Zelfportret van Henk Mual, die zichzelf tegen een gele achtergrond heeft geschilderd, met een zichtbaar pensee",
-          "breedte": 800,
-          "hoogte": 600
-        },
-        {
-          "url": "https://cdn.museum.nl/assets/fd9a5590-e86a-4e1a-a84d-3125bb915ad0?w=800&h=600&x=0&y=256&cropWidth=1427&cropHeight=713&c=32512f55807a83ce2bdfcd0ba4fd613260a4bc4156962588c0926500e8f6b0a5",
-          "tentoonstelling_id": "museum-arnhem-ont-moeten-ontmoet-de-collectie-van-museum-arnhem",
-          "bron": "https://www.museum.nl/nl/museum-arnhem/tentoonstelling/ont-moeten-ontmoet-de-collectie-van-museum-arnhem",
-          "credit": "Museum Arnhem (museum.nl)",
-          "beschrijving": "Gesluierde persoon met een sigaret in de mond.",
-          "breedte": 800,
-          "hoogte": 600
-        },
-        {
-          "url": "https://cdn.museum.nl/assets/bda3e51e-fb3f-45ad-ae75-2b703cfe1404?w=800&h=600&c=11cc8f759fd540d0cd3d3ad4752655c412254831449f523aaf944967ee48caf9",
-          "tentoonstelling_id": "museum-arnhem-ont-moeten-ontmoet-de-collectie-van-museum-arnhem",
-          "bron": "https://www.museum.nl/nl/museum-arnhem/tentoonstelling/ont-moeten-ontmoet-de-collectie-van-museum-arnhem",
-          "credit": "Museum Arnhem (museum.nl)",
-          "beschrijving": "drie kinderen spelen Hocus Focus in Museum Arnhem",
-          "breedte": 800,
-          "hoogte": 600
-        },
-        {
-          "url": "https://cdn.museum.nl/assets/6064aca5-07ed-4a99-aaa3-3582fdfa984c?w=800&h=600&c=bffe760223458148af8929260365f237ca1991b17a29f9872d82ff3291d9c7ed",
-          "tentoonstelling_id": "museum-arnhem-ont-moeten-ontmoet-de-collectie-van-museum-arnhem",
-          "bron": "https://www.museum.nl/nl/museum-arnhem/tentoonstelling/ont-moeten-ontmoet-de-collectie-van-museum-arnhem",
-          "credit": "Museum Arnhem (museum.nl)",
-          "beschrijving": "Moeder en dochter zijn samen aan het knippen en plakken",
-          "breedte": 800,
-          "hoogte": 600
-        },
-        {
           "url": "https://cdn.museum.nl/assets/d0564c5e-1c2f-4c28-bbff-d686f22715a2?w=1200&c=8a09d7efea35032a520204a3776cb1fcdf6c4f4fa7b7c33e1a7d2b5049518dbd",
           "tentoonstelling_id": "museum-arnhem-kleur-bekennen",
           "bron": "https://museumarnhem.nl/nl/plan-je-bezoek",
@@ -4606,6 +4568,51 @@
           "beschrijving": "Een groep diverse mensen staand rond een tafel met papieren en pennen",
           "breedte": 1200,
           "hoogte": 1003
+        },
+        {
+          "url": "https://cdn.museum.nl/assets/4ef3f64b-f0c9-438d-b4a0-e49c4dc64db3?w=3000&c=bb38d8740a0dafd32c88704789953128af2e5f376834a9d8cbc9beb54ba6d753",
+          "tentoonstelling_id": null,
+          "bron": "https://www.museum.nl/nl/museum-arnhem",
+          "credit": "museum.nl / Museum Arnhem",
+          "beschrijving": "Moeder met kinderen in tentoonstellingszaal Tenminste Houdbaar Tot",
+          "breedte": 3000,
+          "hoogte": 2001
+        },
+        {
+          "url": "https://cdn.museum.nl/assets/f47fc74e-e3bf-4902-a96a-34c68471e414?w=1200&c=c657a585612f182ed155b1206d1eb64de9cd959572982521acd6b4dada19c568",
+          "tentoonstelling_id": null,
+          "bron": "https://www.museum.nl/nl/museum-arnhem",
+          "credit": "museum.nl / Museum Arnhem",
+          "beschrijving": "Tuin Museum Arnhem met installatie Maria Roosen",
+          "breedte": 1200,
+          "hoogte": 800
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Arnhem_-_Utrechtseweg_87_-_3.jpg/1920px-Arnhem_-_Utrechtseweg_87_-_3.jpg",
+          "tentoonstelling_id": null,
+          "bron": "https://commons.wikimedia.org/wiki/File:Arnhem_-_Utrechtseweg_87_-_3.jpg",
+          "credit": "Basvb, CC BY-SA 3.0, via Wikimedia Commons",
+          "beschrijving": "Gemeentemuseum",
+          "breedte": 1920,
+          "hoogte": 1440
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/ArnhemMuseum2023.jpg/1920px-ArnhemMuseum2023.jpg",
+          "tentoonstelling_id": null,
+          "bron": "https://commons.wikimedia.org/wiki/File:ArnhemMuseum2023.jpg",
+          "credit": "Vysotsky, CC BY-SA 4.0, via Wikimedia Commons",
+          "beschrijving": "Museum Arnhem, 2023",
+          "breedte": 1920,
+          "hoogte": 2560
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Kochbunker_nummer_twee_Museum_Arnhem.jpg/1920px-Kochbunker_nummer_twee_Museum_Arnhem.jpg",
+          "tentoonstelling_id": null,
+          "bron": "https://commons.wikimedia.org/wiki/File:Kochbunker_nummer_twee_Museum_Arnhem.jpg",
+          "credit": "Leo van Midden, CC BY-SA 4.0, via Wikimedia Commons",
+          "beschrijving": "Small bunker of Pantherstellung in Arnhem",
+          "breedte": 1920,
+          "hoogte": 1275
         }
       ]
     },
@@ -4946,21 +4953,21 @@
           "hoogte": 600
         },
         {
-          "url": "https://cdn.museum.nl/assets/c20665ea-290c-4956-bf53-d79b46b0a87a?w=800&h=600&c=996d869fe92df9cda2b72ec14e1b54e16c474e46c166d4b79ebe236af6ecb444",
-          "tentoonstelling_id": "more-junk-space",
-          "bron": "https://www.museum.nl/nl/museum-more/tentoonstelling/junk-space",
-          "credit": "Museum MORE (museum.nl)",
-          "breedte": 800,
-          "hoogte": 600
+          "url": "https://museummore.gumlet.io/images/Header-Marc-Vaux-Jeanne-Oosting-in-haar-atelier-Rue-de-Belloni-Parijs1930.jpg?w=1200&h=630&q=82&mode=crop",
+          "tentoonstelling_id": "more-kabinet-jeanne-oosting-prijs-2026",
+          "bron": "https://www.moregorssel.nl/tentoonstellingen/kabinet-jeanne-oosting-prijs-2026",
+          "credit": "Museum MORE (moregorssel.nl)",
+          "breedte": 1200,
+          "hoogte": 630
         },
         {
-          "url": "https://cdn.museum.nl/assets/453eb37c-4327-4485-861d-0b4c4e176aa2?w=3000&c=f63cfc572c46b1e5bb1d7602b0934bf0b8664945acffe6f068d863ce80baeaad",
-          "tentoonstelling_id": null,
-          "bron": "https://www.museum.nl/nl/museum-more",
-          "credit": "museum.nl / Museum MORE",
-          "beschrijving": "Zaalfoto ©EvaBroekema",
-          "breedte": 1920,
-          "hoogte": 1281
+          "url": "https://museummore.gumlet.io/images/Gorssel/Tentoonstellingen/2026-Liefde-en-lust/Ina-van-Zyl-Couple-2008-collectie-AkzoNobel-Art-Foundation-foto-Peter-Cox_2026-10-19-125521_jvpk.jpg?w=2000&q=82",
+          "tentoonstelling_id": "more-liefde-en-lust",
+          "bron": "https://www.moregorssel.nl/tentoonstellingen/liefde-en-lust",
+          "credit": "Museum MORE (moregorssel.nl)",
+          "beschrijving": "Beeld uit tentoonstelling ‘Liefde en lust’",
+          "breedte": 2000,
+          "hoogte": 1124
         }
       ]
     },
@@ -5315,20 +5322,20 @@
           "hoogte": 600
         },
         {
-          "url": "https://cdn.museum.nl/assets/0b6181b8-552c-4553-9350-08236831505a?w=800&h=600&c=a4c0a1628cd6f62a5d2f0d4e8b41ee12e567b55d14f8807db363a34667d07655",
-          "tentoonstelling_id": "noordbrabants-de-kinderen-van-sluijters",
-          "bron": "https://www.museum.nl/nl/het-noordbrabants-museum/tentoonstelling/de-kinderen-van-sluijters",
-          "credit": "Het Noordbrabants Museum (museum.nl)",
-          "breedte": 800,
-          "hoogte": 600
-        },
-        {
           "url": "https://cdn.museum.nl/assets/476a7821-a324-46ba-a4fc-d49747cbd6de?w=1200&c=0190840f27cbdf7bb61be23f796075dcc957a48175b669401dd5c7e88b50b783",
           "tentoonstelling_id": "noordbrabants-elf-cult-carnaval",
           "bron": "https://www.museum.nl/nl/het-noordbrabants-museum/tentoonstelling/elf-cult-carnaval",
           "credit": "Het Noordbrabants Museum (museum.nl)",
           "breedte": 1200,
           "hoogte": 539
+        },
+        {
+          "url": "https://www.hetnoordbrabantsmuseum.nl/media/ldzhm0qn/unwoven-unwritten-5.jpg",
+          "tentoonstelling_id": "noordbrabants-brabantse-nieuwe-justin-ugochukwu-polaris-in-blue",
+          "bron": "https://www.hetnoordbrabantsmuseum.nl/bezoek/tentoonstellingen/brabantse-nieuwe-justin-ugochukwu/",
+          "credit": "Het Noordbrabants Museum (hetnoordbrabantsmuseum.nl)",
+          "breedte": 1560,
+          "hoogte": 1040
         }
       ]
     },
@@ -5378,14 +5385,6 @@
           "hoogte": 600
         },
         {
-          "url": "https://cdn.museum.nl/assets/29115653-cc65-4c63-be6e-e38d31a5d6bb?w=1200&c=c5c49bceaa3e573c2b3ca50d16721d0b72f91b186f32335171f5d18a21831a32",
-          "tentoonstelling_id": "design-museum-db-november-music-panorama",
-          "bron": "https://www.museum.nl/nl/design-museum-den-bosch/tentoonstelling/november-music-panorama",
-          "credit": "Design Museum Den Bosch (museum.nl)",
-          "breedte": 1200,
-          "hoogte": 675
-        },
-        {
           "url": "https://cdn.museum.nl/assets/daf421fe-4100-4e31-ad5c-6618e0fb1127?w=3000&c=dcb4d45ac88c3be721a98362fad1ebf021374b20f1c7f7fce0b483bc071996ad",
           "tentoonstelling_id": null,
           "bron": "https://www.museum.nl/nl/design-museum-den-bosch",
@@ -5401,6 +5400,14 @@
           "beschrijving": "De tentoonstelling 'BodyDrift - Anatomies of the Future'",
           "breedte": 2357,
           "hoogte": 3543
+        },
+        {
+          "url": "https://cdn.museum.nl/assets/61140aa3-7ac2-4be6-acb1-b8288d260e22?w=3000&c=c8c733b607e6c911a13060df420e6fba79770869d528fad47c4d85eb5e065716",
+          "tentoonstelling_id": null,
+          "bron": "https://www.museum.nl/nl/design-museum-den-bosch",
+          "credit": "museum.nl / Design Museum Den Bosch",
+          "breedte": 3000,
+          "hoogte": 1997
         }
       ]
     },
@@ -5464,12 +5471,12 @@
           "hoogte": 600
         },
         {
-          "url": "https://cdn.museum.nl/assets/aad77203-b17c-4ba3-a48d-f9d31d276d11?w=800&h=600&c=230eea197902f1498b8004d07bf54e9632a203be222344af1fca89d430ee1442",
-          "tentoonstelling_id": "stedelijk-breda-toren-van-babel-nieuwe-verhalen",
-          "bron": "https://www.museum.nl/nl/stedelijk-museum-breda/tentoonstelling/toren-van-babel-nieuwe-verhalen",
+          "url": "https://cdn.museum.nl/assets/7e430395-0ed3-4961-8a20-70f5143d11f7?w=1200&c=5c5bf7a1357c5150401793a23b9e8e3e1a33e55ca505e6eacfd46d33d8eeed2c",
+          "tentoonstelling_id": "stedelijk-breda-de-stem-van-de-natuur",
+          "bron": "https://www.museum.nl/nl/stedelijk-museum-breda/tentoonstelling/de-stem-van-de-natuur",
           "credit": "Stedelijk Museum Breda (museum.nl)",
-          "breedte": 800,
-          "hoogte": 600
+          "breedte": 1200,
+          "hoogte": 1800
         }
       ]
     },
@@ -8938,6 +8945,14 @@
           "hoogte": 800
         },
         {
+          "url": "https://brutus.nl/files/h/eve.207.orgasmagorialeader321024x683.jpg",
+          "tentoonstelling_id": "brutus-dries-verhoeven-orgasmagoria",
+          "bron": "https://brutus.nl/en/programme/on+view/opening+orgasmagoria/",
+          "credit": "Brutus (brutus.nl)",
+          "breedte": 1024,
+          "hoogte": 683
+        },
+        {
           "url": "https://cdn.museum.nl/assets/0b142acc-ecb4-49d2-94d1-fd176995b899?w=1200&c=d6e36a23e8ca65825183565c70a4e96cb96034b82dd29b8fef65e468492cfe1c",
           "tentoonstelling_id": null,
           "bron": "https://www.museum.nl/nl/brutus",
@@ -8960,22 +8975,6 @@
           "credit": "Brutus (brutus.nl)",
           "breedte": 1966,
           "hoogte": 1311
-        },
-        {
-          "url": "https://brutus.nl/files/h/eve.207.orgasmagorialeader321024x683.jpg",
-          "tentoonstelling_id": null,
-          "bron": "https://www.brutus.nl/",
-          "credit": "Brutus (brutus.nl)",
-          "breedte": 1024,
-          "hoogte": 683
-        },
-        {
-          "url": "https://brutus.nl/files/h/eve.208.daria_klein.jpg",
-          "tentoonstelling_id": null,
-          "bron": "https://www.brutus.nl/",
-          "credit": "Brutus (brutus.nl)",
-          "breedte": 1006,
-          "hoogte": 667
         }
       ]
     },
@@ -10594,6 +10593,15 @@
       "categorie_bron": "afgeleid uit naam/omschrijving op museum.nl",
       "toegevoegd_in": "uitbreiding-museumkaart-2026-10-26",
       "fotos_overzicht": [
+        {
+          "url": "https://cdn.museum.nl/assets/dade3ce5-d16e-4cd0-be55-5d6bf1385a99?w=1200&c=963edfc6bc7b7299d80ff7135e894436ea55e1f8d568a3b563a69e1b09e9b970",
+          "tentoonstelling_id": "discovery-museum-aan-tafel",
+          "bron": "https://www.museum.nl/nl/discovery-museum/tentoonstelling/aan-tafel",
+          "credit": "Discovery Museum (museum.nl)",
+          "beschrijving": "Beeld uit tentoonstelling ‘Aan Tafel!’",
+          "breedte": 1200,
+          "hoogte": 800
+        },
         {
           "url": "https://cdn.museum.nl/assets/a2709915-c06b-4944-85f1-cf20fa8b7cec?w=3000&c=44a99b980cfc2dd5549bdc9a42e9a557202beb60870855cc2968b59b54ced9ac",
           "tentoonstelling_id": null,
@@ -14292,28 +14300,28 @@
           "hoogte": 840
         },
         {
-          "url": "https://cdn.museum.nl/assets/11956699-417a-4a00-9798-ab0584578564?w=1200&c=001bc9484de3b1d269ac0e44f580038285e4fab762cd3b8eefd7f35169e30be0",
-          "tentoonstelling_id": "hortus-botanicus-leiden-gigabeestjes",
-          "bron": "https://hortusleiden.nl/zien-en-doen/agenda/activiteiten/gigabeestjes",
+          "url": "https://static.hortusleiden.nl/cache/planten-en-planeten_49.19031/planten-en-planeten_49-s1280x840-fwebp.webp",
+          "tentoonstelling_id": "hortus-botanicus-leiden-planten-planeten",
+          "bron": "https://hortusleiden.nl/zien-en-doen/agenda/activiteiten/planten-planeten",
           "credit": "Hortus botanicus Leiden (hortusleiden.nl)",
-          "breedte": 1200,
-          "hoogte": 600
-        },
-        {
-          "url": "https://static.hortusleiden.nl/cache/p1160562.20926/p1160562-s1280x840-fwebp.webp",
-          "tentoonstelling_id": "hortus-botanicus-leiden-gigabeestjes",
-          "bron": "https://hortusleiden.nl/zien-en-doen/agenda/activiteiten/gigabeestjes",
-          "credit": "Hortus botanicus Leiden (hortusleiden.nl)",
-          "breedte": 1118,
+          "breedte": 1260,
           "hoogte": 840
         },
         {
-          "url": "https://static.hortusleiden.nl/cache/p1160603.20927/p1160603-s1280x840-fwebp.webp",
-          "tentoonstelling_id": "hortus-botanicus-leiden-gigabeestjes",
-          "bron": "https://hortusleiden.nl/zien-en-doen/agenda/activiteiten/gigabeestjes",
+          "url": "https://static.hortusleiden.nl/cache/planten-planeten.18798/planten-planeten-s1920x1080.jpg",
+          "tentoonstelling_id": "hortus-botanicus-leiden-planten-planeten",
+          "bron": "https://hortusleiden.nl/zien-en-doen/agenda/activiteiten/planten-planeten",
           "credit": "Hortus botanicus Leiden (hortusleiden.nl)",
-          "breedte": 1118,
-          "hoogte": 840
+          "breedte": 1080,
+          "hoogte": 1080
+        },
+        {
+          "url": "https://cdn.museum.nl/assets/9d96be97-2a5b-4f58-b654-0081c800721a?w=3000&c=8b206991d9b9943fbbd00c0062b51994776440bfdbf08efade9c7cb7e9e12507",
+          "tentoonstelling_id": null,
+          "bron": "https://www.museum.nl/nl/hortus-botanicus-leiden",
+          "credit": "museum.nl / Hortus botanicus Leiden",
+          "breedte": 2500,
+          "hoogte": 1667
         }
       ]
     },
@@ -17184,6 +17192,15 @@
       "categorie_bron": "afgeleid uit naam/omschrijving op museum.nl",
       "toegevoegd_in": "uitbreiding-museumkaart-2026-10-26",
       "fotos_overzicht": [
+        {
+          "url": "https://cdn.museum.nl/assets/2640eee0-6428-4f0a-8867-7a91808e1b4e?w=1200&x=24&y=174&cropWidth=7472&cropHeight=3736&c=3602dba67d155c302f6799312454787ed5604785e3267db7ab2248e157ae2ab9",
+          "tentoonstelling_id": "kempenmuseum-de-kempen-begint-hier",
+          "bron": "https://www.museum.nl/nl/kempenmuseum/tentoonstelling/de-kempen-begint-hier",
+          "credit": "Kempenmuseum (museum.nl)",
+          "beschrijving": "Beeld uit tentoonstelling ‘De Kempen begint hier’",
+          "breedte": 1200,
+          "hoogte": 600
+        },
         {
           "url": "https://www.kempenmuseum.nl/wp-content/themes/yootheme/cache/8a/Slider7-8a6abf67.webp",
           "tentoonstelling_id": null,
@@ -21708,40 +21725,6 @@
       "toegevoegd_in": "uitbreiding-museumkaart-2026-10-26",
       "fotos_overzicht": [
         {
-          "url": "https://cdn.museum.nl/assets/4fdcd444-c128-4e22-b8ea-5fb7cd360db8?w=1200&c=4530992c42619d4b8ac2977435e0b3f19281f38e629fdd75e07533138422d2dc",
-          "tentoonstelling_id": "museum-de-wieger-brabant-modern-in-het-spoor-van-sluijters-en-andere-v",
-          "bron": "https://dewieger.nl/",
-          "credit": "Museum De Wieger (dewieger.nl)",
-          "beschrijving": "Jan Kruisen, Hortensia's, Olieverf op doek, ca. 1925. Foto Peter Cox  Eindhoven te zien in expositie Brabant Modern in De Wieger",
-          "breedte": 1200,
-          "hoogte": 667
-        },
-        {
-          "url": "https://dewieger.nl/wp-content/uploads/2021/11/HW-in-atelier-1929-KLEINE-ATELIER-scaled.jpeg",
-          "tentoonstelling_id": "museum-de-wieger-brabant-modern-in-het-spoor-van-sluijters-en-andere-v",
-          "bron": "https://dewieger.nl/",
-          "credit": "Museum De Wieger (dewieger.nl)",
-          "breedte": 1709,
-          "hoogte": 2560
-        },
-        {
-          "url": "https://cdn.museum.nl/assets/9821c8a1-ca0b-43ad-bd65-ee20ffcd8f96?w=1200&c=2186b32d33370cd8ea0202f81d437a42a47b69f8f57d04d23ed152442c022ab0",
-          "tentoonstelling_id": "museum-de-wieger-de-judaskus",
-          "bron": "https://dewieger.nl/",
-          "credit": "Museum De Wieger (dewieger.nl)",
-          "beschrijving": "Joep Nicolas, portret van zittende jonge vrouw, gemengde techniek, collectie De Wieger (schenking Renée Smisthuis)",
-          "breedte": 1200,
-          "hoogte": 667
-        },
-        {
-          "url": "https://dewieger.nl/wp-content/uploads/2026/08/Josianne-Bremmer-nieuwe-directeur-De-Wieger.-Foto-Ria-van-der-Ploeg.jpg",
-          "tentoonstelling_id": "museum-de-wieger-de-judaskus",
-          "bron": "https://dewieger.nl/",
-          "credit": "Museum De Wieger (dewieger.nl)",
-          "breedte": 1920,
-          "hoogte": 1277
-        },
-        {
           "url": "https://cdn.museum.nl/assets/e2d04a66-8eb6-4533-ae2d-06ad9f743992?w=1200&c=10377028a04643969d7709889b42585c82ce8ad3eda52d44c0b8495cd6974373",
           "tentoonstelling_id": "museum-de-wieger-in-de-ateliers-rene-ziedses-des-plantes-het-bomige",
           "bron": "https://www.museum.nl/nl/museum-de-wieger/tentoonstelling/rene-ziedses-des-plantes-het-bomige",
@@ -21750,12 +21733,44 @@
           "hoogte": 667
         },
         {
+          "url": "https://dewieger.nl/wp-content/uploads/2026/08/Rene-Ziedses-Des-Plantes-Wat-ik-het-mooiste-vind-is-hoop-op-de-toekomst-Foto-Harrie-Jegerings-kopie-detail-scaled.jpg",
+          "tentoonstelling_id": "museum-de-wieger-in-de-ateliers-rene-ziedses-des-plantes-het-bomige",
+          "bron": "https://dewieger.nl/tentoonstelling/in-de-ateliers-rene-ziedses-des-plantes/",
+          "credit": "Museum De Wieger (dewieger.nl)",
+          "breedte": 1719,
+          "hoogte": 2560
+        },
+        {
           "url": "https://dewieger.nl/wp-content/uploads/2026/08/Rene-Ziedses-Des-Plantes-Wat-ik-het-mooiste-vind-is-hoop-op-de-toekomst-Foto-Harrie-Jegerings-kopie-scaled.jpg",
           "tentoonstelling_id": "museum-de-wieger-in-de-ateliers-rene-ziedses-des-plantes-het-bomige",
           "bron": "https://dewieger.nl/tentoonstelling/in-de-ateliers-rene-ziedses-des-plantes/",
           "credit": "Museum De Wieger (dewieger.nl)",
           "breedte": 2048,
           "hoogte": 2560
+        },
+        {
+          "url": "https://dewieger.nl/wp-content/uploads/2026/04/The-story-of-the-flying-treelandscape-no.1-180-x-60-cm.-2023--scaled.jpg",
+          "tentoonstelling_id": "museum-de-wieger-in-de-ateliers-rene-ziedses-des-plantes-het-bomige",
+          "bron": "https://dewieger.nl/tentoonstelling/in-de-ateliers-rene-ziedses-des-plantes/",
+          "credit": "Museum De Wieger (dewieger.nl)",
+          "breedte": 2560,
+          "hoogte": 862
+        },
+        {
+          "url": "https://dewieger.nl/wp-content/uploads/2026/04/dancing-tree-no-3a-1-scaled.jpg",
+          "tentoonstelling_id": "museum-de-wieger-in-de-ateliers-rene-ziedses-des-plantes-het-bomige",
+          "bron": "https://dewieger.nl/tentoonstelling/in-de-ateliers-rene-ziedses-des-plantes/",
+          "credit": "Museum De Wieger (dewieger.nl)",
+          "breedte": 2560,
+          "hoogte": 1714
+        },
+        {
+          "url": "https://dewieger.nl/wp-content/uploads/2026/04/Just-walk-on-or-disappear-no.1-30x105-60x105-45x105cm-2021-scaled.jpeg",
+          "tentoonstelling_id": "museum-de-wieger-in-de-ateliers-rene-ziedses-des-plantes-het-bomige",
+          "bron": "https://dewieger.nl/tentoonstelling/in-de-ateliers-rene-ziedses-des-plantes/",
+          "credit": "Museum De Wieger (dewieger.nl)",
+          "breedte": 2560,
+          "hoogte": 1685
         }
       ]
     },
@@ -21812,14 +21827,6 @@
           "hoogte": 1333
         },
         {
-          "url": "https://museumdezwartetulp.nl/wp-content/uploads/2026/05/img_4494-1.jpg",
-          "tentoonstelling_id": "museum-de-zwarte-tulp-de-krokus-wijst-beton-zijn-grens",
-          "bron": "https://museumdezwartetulp.nl/presentaties/",
-          "credit": "Museum De Zwarte Tulp (museumdezwartetulp.nl)",
-          "breedte": 1080,
-          "hoogte": 720
-        },
-        {
           "url": "https://cdn.museum.nl/assets/59da417f-43e7-4702-b15e-6ab5c9858ada?w=1200&x=0&y=161&cropWidth=2362&cropHeight=1181&c=4b1407ed8d697e2cb90923c977fef27555788b76cceab68a524c1f761a5477db",
           "tentoonstelling_id": "museum-de-zwarte-tulp-delft-bloeit-de-schatkamer-van-alexander-pechtol",
           "bron": "https://museumdezwartetulp.nl/presentaties/",
@@ -21827,6 +21834,15 @@
           "beschrijving": "Alexander Pechtold",
           "breedte": 1200,
           "hoogte": 600
+        },
+        {
+          "url": "https://cdn.museum.nl/assets/50c8649c-a0f0-43e3-b8b4-b5f362297f90?w=1200&c=e6fdc89930e8348a8506125b4e341026579277ba9ec7c0653c58414cd89045ac",
+          "tentoonstelling_id": "museum-de-zwarte-tulp-winterwonderland-vroegbloeiers-in-het-prentenkab",
+          "bron": "https://www.museum.nl/nl/museum-de-zwarte-tulp/tentoonstelling/winterwonderland-vroegbloeiers-in-het-prentenkabinet",
+          "credit": "Museum De Zwarte Tulp (museum.nl)",
+          "beschrijving": "Beeld uit tentoonstelling ‘Winterwonderland – vroegbloeiers in het prentenkabinet’",
+          "breedte": 945,
+          "hoogte": 1375
         }
       ]
     },
@@ -26089,15 +26105,6 @@
           "credit": "museum.nl / Museum Slager",
           "breedte": 1200,
           "hoogte": 800
-        },
-        {
-          "url": "https://cdn.museum.nl/assets/34fef02d-edd4-433f-8dae-1731e100b202?w=1200&c=fe2d5a983e0e90898500ee2390144ceb553c5a3ab45086af8dfc86f33523a36d",
-          "tentoonstelling_id": "museum-slager-bossche-heeren",
-          "bron": "https://museumslager.nl/museum-slager-opent-de-deuren-van-een-bijzondere-bossche-societeit-voor-de-tentoonstelling-bossche-heeren/",
-          "credit": "Museum Slager (museumslager.nl)",
-          "beschrijving": "19e eeuws rond portret van een klein jongetje",
-          "breedte": 1200,
-          "hoogte": 1200
         }
       ]
     },
@@ -27295,14 +27302,6 @@
           "hoogte": 800
         },
         {
-          "url": "https://cdn.museum.nl/assets/1a4b104d-5236-4008-accf-e2703b802daf?w=1200&x=630&y=0&cropWidth=5111&cropHeight=2555&c=6bcad55cd1514d0432182a449e2de7735136f8f64fca43597440057449819b6f",
-          "tentoonstelling_id": "museum-tweestromenland-leven-op-en-met-de-dijk-marcel-van-den-bergh",
-          "bron": "https://www.museum.nl/nl/museum-tweestromenland/tentoonstelling/leven-op-en-met-de-dijk-marcel-van-den-bergh",
-          "credit": "Museum Tweestromenland (museum.nl)",
-          "breedte": 1200,
-          "hoogte": 600
-        },
-        {
           "url": "https://cdn.museum.nl/assets/23a6f2af-feb4-43d4-bbd6-b9f1c997433c?w=1200&c=e3893ce0502cfc44f30dd00bff34a8b158ddf5ce19ff1d611ea06153ab301580",
           "tentoonstelling_id": "museum-tweestromenland-sporen-van-steenfabrieken-kunst-van-nellie-hend",
           "bron": "https://www.museumtweestromenland.nl/2026/09/17/sporen-van-steenfabrieken-kunst-van-nellie-hendriks-en-ben-wasser/",
@@ -27335,6 +27334,15 @@
           "beschrijving": "Vaste tentoonstelling over vondsten uit de prehistorie in het land van Maas en Waal",
           "breedte": 2048,
           "hoogte": 1366
+        },
+        {
+          "url": "https://cdn.museum.nl/assets/3a64fab8-8374-4faa-b75b-bb3123e8f6ab?w=3000&c=a1c783f8d6da187c91aa23ae2b237935c184788e93ff8127cc98c87e5ec0ce34",
+          "tentoonstelling_id": null,
+          "bron": "https://www.museum.nl/nl/museum-tweestromenland",
+          "credit": "museum.nl / Museum Tweestromenland",
+          "beschrijving": "Maquette van Maas en Waal, waarin zichtbaar is de invloed van overstromingen in het gebied",
+          "breedte": 3000,
+          "hoogte": 2250
         }
       ]
     },
@@ -27382,22 +27390,6 @@
           "hoogte": 720
         },
         {
-          "url": "https://cdn.museum.nl/assets/365a76b1-dcba-408f-ad74-a096e6453667?w=1200&c=e7ee49920f7f5ef1ab11db9f037a79031a2c605b85a260e27b8b9bb8a2bd0880",
-          "tentoonstelling_id": "museum-valkenburg-100-jaar-lourdesgrot-valkenburg-1926-2026",
-          "bron": "https://www.museumvalkenburg.nl/agenda/100-jaar-lourdesgrot-valkenburg-1926-2026/",
-          "credit": "Museum Valkenburg (museumvalkenburg.nl)",
-          "breedte": 1200,
-          "hoogte": 884
-        },
-        {
-          "url": "https://www.museumvalkenburg.nl/wp-content/uploads/2026/04/pl46zbQ8pjrT-flyerfoto-lourdesgrot_featured-image.jpg",
-          "tentoonstelling_id": "museum-valkenburg-100-jaar-lourdesgrot-valkenburg-1926-2026",
-          "bron": "https://www.museumvalkenburg.nl/agenda/100-jaar-lourdesgrot-valkenburg-1926-2026/",
-          "credit": "Museum Valkenburg (museumvalkenburg.nl)",
-          "breedte": 1280,
-          "hoogte": 720
-        },
-        {
           "url": "https://cdn.museum.nl/assets/82d63834-d23d-4f03-ba8f-16a57e12a47c?w=1200&c=0efbdcf466afd39efecaa4356778fdb00db5c947cdde2bf56c09b650ba0b54bf",
           "tentoonstelling_id": "museum-valkenburg-licht-op-kunst-limburgse-kunstenaars-in-museum-valke",
           "bron": "https://www.museumvalkenburg.nl/agenda/licht-op-kunst-limburgse-kunstenaars-in-museum-valkenburg-2010-2026/",
@@ -27406,12 +27398,29 @@
           "hoogte": 1209
         },
         {
+          "url": "https://www.museumvalkenburg.nl/wp-content/uploads/2026/07/licht-op-kunst-2026_featured-image.jpg",
+          "tentoonstelling_id": "museum-valkenburg-licht-op-kunst-limburgse-kunstenaars-in-museum-valke",
+          "bron": "https://www.museumvalkenburg.nl/agenda/licht-op-kunst-limburgse-kunstenaars-in-museum-valkenburg-2010-2026/",
+          "credit": "Museum Valkenburg (museumvalkenburg.nl)",
+          "breedte": 1280,
+          "hoogte": 720
+        },
+        {
           "url": "https://cdn.museum.nl/assets/68c11cd1-2255-4536-a2eb-4752420b5f26?w=1200&c=36c2418974999fe8efe574ab96824928f58d66f6def5a630e098f87412800fdd",
           "tentoonstelling_id": "museum-valkenburg-75-jaar-geschiedenis-en-kunst",
           "bron": "https://www.museumvalkenburg.nl/agenda/museum-valkenburg-75-jaar-geschiedenis-en-kunst/",
           "credit": "Museum Valkenburg (museumvalkenburg.nl)",
           "breedte": 1200,
           "hoogte": 675
+        },
+        {
+          "url": "https://cdn.museum.nl/assets/a089c0a7-c473-461a-ad01-3b1f9947abef?w=3000&c=3f423c0162db6e80c4f4c4def0677e6b0c99f902b890671ba685beffe8953e25",
+          "tentoonstelling_id": null,
+          "bron": "https://www.museum.nl/nl/museum-valkenburg",
+          "credit": "museum.nl / Museum Valkenburg",
+          "beschrijving": "Geologie, archeologie en vuurstenen",
+          "breedte": 1280,
+          "hoogte": 720
         }
       ]
     },
@@ -33616,6 +33625,15 @@
       "toegevoegd_in": "uitbreiding-museumkaart-2026-10-26",
       "fotos_overzicht": [
         {
+          "url": "https://cdn.museum.nl/assets/e5d00e10-6891-4f42-afe7-8e45c012b676?w=1200&c=2d9c1e3eb45e09e63aec68057cda3a5756d5646a360e2d15b83e8593278ccf4d",
+          "tentoonstelling_id": "purmerends-museum-lotti-van-der-gaag-in-beeld",
+          "bron": "https://www.museum.nl/nl/purmerends-museum/tentoonstelling/lotti-van-der-gaag-in-beeld",
+          "credit": "Purmerends Museum (museum.nl)",
+          "beschrijving": "Beeld uit tentoonstelling ‘Lotti van der Gaag in Beeld’",
+          "breedte": 1200,
+          "hoogte": 997
+        },
+        {
           "url": "https://cdn.museum.nl/assets/7b406089-e6fd-4e81-bc2c-4e414183a19f?w=3000&c=47e25d9413b14312a3ffeab37ffd947cfdfa0f459cf95149c65ea8019a913764",
           "tentoonstelling_id": null,
           "bron": "https://www.museum.nl/nl/purmerends-museum",
@@ -33657,14 +33675,6 @@
           "credit": "Purmerends Museum (purmerendsmuseum.nl)",
           "breedte": 1278,
           "hoogte": 800
-        },
-        {
-          "url": "https://www.purmerendsmuseum.nl/images/themes/Lotti_van_der_Gaag_ca._1985_in_haar_atelier_aan_de_Rue_Alain_Parijs_fotograaf_Nico_Koster.jpg",
-          "tentoonstelling_id": null,
-          "bron": "https://www.purmerendsmuseum.nl",
-          "credit": "Purmerends Museum (purmerendsmuseum.nl)",
-          "breedte": 1280,
-          "hoogte": 799
         }
       ]
     },
@@ -35386,6 +35396,15 @@
       "toegevoegd_in": "uitbreiding-museumkaart-2026-10-26",
       "fotos_overzicht": [
         {
+          "url": "https://cdn.museum.nl/assets/4f58ebf5-ed08-46c8-b8ba-f718f2fb0453?w=1200&x=1800&y=0&cropWidth=8400&cropHeight=4200&c=051a24888a265a40c217a40c9f11fb3814250cc56dbfd086214ed14ae6495272",
+          "tentoonstelling_id": "stadsmuseum-veenendaal-geert-jan-jansen-meesterschilder",
+          "bron": "https://www.museum.nl/nl/stadsmuseum-veenendaal/tentoonstelling/geert-jan-jansen-meesterschilder",
+          "credit": "Stadsmuseum Veenendaal (museum.nl)",
+          "beschrijving": "Beeld uit tentoonstelling ‘Geert Jan Jansen – Meesterschilder’",
+          "breedte": 1200,
+          "hoogte": 600
+        },
+        {
           "url": "https://cdn.museum.nl/assets/c67ea25d-15c4-4be5-a761-fef450bffd18?w=3000&c=9119fa94819658587f0e6c214a2f926445e187e4e1c1a5c7eb02eee76234b069",
           "tentoonstelling_id": null,
           "bron": "https://www.museum.nl/nl/stadsmuseum-veenendaal",
@@ -35730,6 +35749,15 @@
       "toegevoegd_in": "uitbreiding-museumkaart-2026-10-26",
       "fotos_overzicht": [
         {
+          "url": "https://cdn.museum.nl/assets/94f666dc-3ec8-44bb-bfdd-7ae0996ee86e?w=1200&c=2883196f771dbf65cd687cba74cc1d5c99f9d39c222167271794d34cbf36cbeb",
+          "tentoonstelling_id": "stedelijk-museum-zutphen-heiligen-helden-sint-justus-rubens-en-de-pelg",
+          "bron": "https://www.museum.nl/nl/stedelijk-museum-zutphen/tentoonstelling/heiligen-helden-sint-justus-rubens-en-de-pelgrims",
+          "credit": "Stedelijk Museum Zutphen (museum.nl)",
+          "beschrijving": "Een foto van het schilderij P.P. Rubens - Het Wonder van Sint Justus",
+          "breedte": 1200,
+          "hoogte": 1743
+        },
+        {
           "url": "https://cdn.museum.nl/assets/14c5e28c-3ee6-4c85-b1fa-76afef711179?w=1200&c=f27d1c12cac95fe7a7b21954868e4bebc36cf20eafd090fae6b4fff23fd279ec",
           "tentoonstelling_id": "stedelijk-museum-zutphen-bas-kosters-we-are-all-works-of-art",
           "bron": "https://www.museum.nl/nl/stedelijk-museum-zutphen/tentoonstelling/bas-kosters-we-are-all-works-of-art",
@@ -35773,15 +35801,6 @@
           "beschrijving": "Vader legt aan kind uit wat er in een vitrinekast met oude objecten in Stedelijk Museum Zutphen te zien is",
           "breedte": 1897,
           "hoogte": 1232
-        },
-        {
-          "url": "https://cdn.museum.nl/assets/a6fe473d-785b-4690-8776-299a46a24b27?w=3000&c=03102df9afe18bf32854b8972c4592e33ab5a3a0a7ad1d82310bfbe3f91d6168",
-          "tentoonstelling_id": null,
-          "bron": "https://www.museum.nl/nl/stedelijk-museum-zutphen",
-          "credit": "museum.nl / Stedelijk Museum Zutphen",
-          "beschrijving": "In het Stedelijk Museum Zutphen vind je veel objecten die tot de oudsten van Nederland behoren, zo ook deze Maan- en Klaagbrief uit 1493. Het oudste 'stripverhaal' van Nederland",
-          "breedte": 2824,
-          "hoogte": 3000
         }
       ]
     },
@@ -38110,6 +38129,15 @@
           "hoogte": 1729
         },
         {
+          "url": "https://cdn.museum.nl/assets/de87ea64-6a84-4f0f-bee5-0aab447f8035?w=1200&c=83af76b02ca58747e6b13f75ed00ecb440f30e1ae0f061f695b4a5e27711873c",
+          "tentoonstelling_id": "volendams-museum-onderbroken-tijd",
+          "bron": "https://www.museum.nl/nl/volendams-museum/tentoonstelling/onderbroken-tijd",
+          "credit": "Volendams Museum (museum.nl)",
+          "beschrijving": "Beeld uit tentoonstelling ‘Onderbroken Tijd’",
+          "breedte": 1200,
+          "hoogte": 662
+        },
+        {
           "url": "https://irp.cdn-website.com/27c85139/dms3rep/multi/opt/Oe+Vrauwe+Keike+1920x1280-2-1263w.png",
           "tentoonstelling_id": null,
           "bron": "https://www.volendamsmuseum.nl/",
@@ -38143,14 +38171,6 @@
           "credit": "Volendams Museum (volendamsmuseum.nl)",
           "breedte": 1832,
           "hoogte": 879
-        },
-        {
-          "url": "https://irp.cdn-website.com/27c85139/dms3rep/multi/opt/Toverstafjes+1920x1280-1920w.jpg",
-          "tentoonstelling_id": null,
-          "bron": "https://www.volendamsmuseum.nl/",
-          "credit": "Volendams Museum (volendamsmuseum.nl)",
-          "breedte": 1920,
-          "hoogte": 1280
         }
       ]
     },
@@ -39604,6 +39624,20 @@
           "hoogte": 1080
         },
         {
+          "url": "https://www.rijksmuseum.nl/assets/147dde9e-c250-4ed9-b941-39800085a4e3?w=960&h=1080&fx=1190&fy=1235&c=911b02c83374c6faa087e90f879d25025cfda62bf28b029e5ac3ca0d1085181e",
+          "bron": "https://www.rijksmuseum.nl/nl/zien-en-doen/tentoonstellingen/document-nederland-nieuwe-energie",
+          "credit": "Rijksmuseum (rijksmuseum.nl)",
+          "breedte": 960,
+          "hoogte": 1080
+        },
+        {
+          "url": "https://www.rijksmuseum.nl/assets/8a5a723c-b694-480d-a6d6-5fecbdeed08a?w=960&h=1080&fx=3277&fy=2226&c=bc773b6cdfadba359f10be9c18ee43d232b5c7d900b3c39ca9a4dd62feee7cec",
+          "bron": "https://www.rijksmuseum.nl/nl/zien-en-doen/tentoonstellingen/document-nederland-nieuwe-energie",
+          "credit": "Rijksmuseum (rijksmuseum.nl)",
+          "breedte": 960,
+          "hoogte": 1080
+        },
+        {
           "url": "https://www.rijksmuseum.nl/assets/b24e834d-6b7c-41bb-87b0-8c04ca8ce915?w=960&h=1080&fx=2728&fy=1819&c=e2b38e4d8fce796ff23c6eba485aa385edbf3a16a28ec068babac452cc0bdac2",
           "bron": "https://www.rijksmuseum.nl/nl/zien-en-doen/tentoonstellingen/document-nederland-nieuwe-energie",
           "credit": "Rijksmuseum (rijksmuseum.nl)",
@@ -39905,19 +39939,19 @@
       "museumkaart_toeslag": {
         "toeslag": true,
         "bedrag_eur": 10.0,
-        "toelichting": "Toeslag met Museumkaart: € 10"
+        "toelichting": "Toeslag met Museumkaart: € 10 Tijdslot (starttijd) nodig voor de Kusama-tentoonstelling: de ticketpagina van het Stedelijk vraagt een starttijd (gecontroleerd 04-12-2026)."
       },
       "reserveren": {
-        "nodig": "onbekend",
+        "nodig": "verplicht",
         "drukte": "Kusama: werken met tijdsloten \"zodat het niet te druk wordt\"; rijen bij de Infinity Rooms (Het Parool).",
         "ticket_url": "https://www.stedelijk.nl/nl/tickets",
-        "gecontroleerd_op": "2026-11-27T09:30:00+01:00",
+        "gecontroleerd_op": "2026-12-04T09:30:00+01:00",
         "beschikbaarheid": "ticketshop niet uitleesbaar (de datum- en tijdslotkeuze zit achter een bestelstap die zonder browsersessie niet uit te lezen is; zie ticketlink)",
         "weekenden_gecontroleerd": [
-          "28–29 nov",
           "5–6 dec",
           "12–13 dec",
-          "19–20 dec"
+          "19–20 dec",
+          "26–27 dec"
         ]
       },
       "recensies": [
@@ -40156,7 +40190,7 @@
       ],
       "startdatum": "2026-09-18",
       "einddatum": "2026-11-27",
-      "status": "lopend",
+      "status": "afgelopen",
       "beschrijving": "Foam presenteert de eerste museale solotentoonstelling van de in Londen gevestigde fotografe Keerthana Kunnath. In haar werk zet zij de camera in als instrument om sociaalculturele vraagstukken te onderzoeken en zichtbaar te maken.",
       "verhaal_kunstenaar": "In haar debuutserie Not What You Saw documenteerde Kunnath vrouwelijke bodybuilders in Kerala, Zuid-India. De serie daagt conventionele stereotypen uit en stelt de culturele opvattingen over gender en schoonheid in de regio ter discussie. De beelden stralen zowel kracht als zachtheid uit en nodigen de kijker uit om opnieuw te kijken: naar vooroordelen over hoe een vrouw eruit zou moeten zien, en naar zichzelf.",
       "tags": [
@@ -40426,7 +40460,7 @@
         "Antonis Pittas"
       ],
       "startdatum": "2026-07-18",
-      "einddatum": "2027-03-07",
+      "einddatum": "2027-03-14",
       "status": "lopend",
       "beschrijving": "Vanaf 18 juli 2026 presenteert Kunstmuseum Den Haag een nieuwe editie van Mix & Match.",
       "verhaal_kunstenaar": "Antonis Pittas onderzoekt in zijn werk hoe kunst, politiek en ideologie met elkaar verweven zijn. Voor Mix & Match maakte hij ‘Bleu, blauw, μπλε, blau, blue – Compositions’, waarin de kleur blauw centraal staat. Blauw verwijst tegelijk naar De Stijl, de NAVO, spiritualiteit en politieke macht. Hij combineert collectiewerken met architectuur, archiefmateriaal en nieuwe installaties, en laat zien dat kleur en compositie nooit alleen esthetisch zijn.",
@@ -40463,7 +40497,8 @@
         ]
       },
       "bron_url": "https://www.kunstmuseum.nl/nl/tentoonstellingen/mix-match-antonis-pittas",
-      "museumnl_url": "https://www.museum.nl/nl/kunstmuseum-den-haag/tentoonstelling/mix-match-antonis-pittas"
+      "museumnl_url": "https://www.museum.nl/nl/kunstmuseum-den-haag/tentoonstelling/mix-match-antonis-pittas",
+      "looptijd_tekst": "18 juli 2026 t/m 14 maart 2027"
     },
     {
       "id": "kunstmuseum-dh-reflections-on-fashion",
@@ -40592,7 +40627,7 @@
         "Janny van der Heijden (co-conservator)"
       ],
       "startdatum": "2026-11-28",
-      "status": "binnenkort",
+      "status": "nieuw",
       "beschrijving": "Ontdek de magie van Delfts aardewerk en bewonder een van 's werelds grootste collecties Delfts Blauw.",
       "verhaal_kunstenaar": "Vanaf 28 november toont Kunstmuseum Den Haag Blauw van jou - de magie van Delfts aardewerk, met maar liefst 1.000 objecten. Janny van der Heijden is co-conservator van de nieuwe meerjarige tentoonstelling waarin 4 eeuwen ambacht worden belicht. Van huisraad tot haute couture: Delfts Blauw is nooit uit de mode geraakt. Kunstmuseum Den Haag heeft een van ’s werelds grootste collecties Delfts Blauw, die de komende jaren in een nieuwe opstelling te zien is.",
       "tags": [
@@ -41590,7 +41625,7 @@
       ],
       "startdatum": "2026-03-25",
       "einddatum": "2026-11-29",
-      "status": "lopend",
+      "status": "afgelopen",
       "beschrijving": "In Ruimtereis zie je sculpturen, video en werken op papier die onze relatie tot het universum en het heelal verkennen. Kijk mee naar boven en keer je naar buiten, vanaf de aarde de ruimte in.",
       "verhaal_kunstenaar": "Kunstenaars verwerken hun belangstelling voor de kosmos op verschillende manieren in hun werk. Het is haast ongrijpbaar, het mysterieuze oneindige en de verhouding van ‘onze’ aarde tot andere planeten, tot hemellichamen, tot alles wat zich tussen hemel en aarde afspeelt.",
       "tags": [
@@ -42101,7 +42136,7 @@
         "nodig": "onbekend",
         "ticket_url": "https://tickets.groningermuseum.nl/nl/tickets",
         "gecontroleerd_op": "2026-11-27T09:30:00+01:00",
-        "beschikbaarheid": "Ticketshop uitgelezen op 27-11-2026: dagtickets zonder tijdslot; geen uitverkochte of geblokkeerde dagen in de weekenden 28–29 nov, 5–6 dec, 12–13 dec, 19–20 dec. Je kunt dus binnen de openingstijden vanaf 11:00 binnenlopen (ruim 2,5–3 uur tot sluiting).",
+        "beschikbaarheid": "Ticketshop uitgelezen op 27-11-2026: dagtickets zonder tijdslot; geen uitverkochte of geblokkeerde dagen in de weekenden 28–29 nov, 5–6 dec, 12–13 dec, 19–20 dec. Je kunt dus binnen de openingstijden vanaf 11:00 binnenlopen (ruim 2,5–3 uur tot sluiting). Op 04-12-2026 is de datumkeuze niet opnieuw uit te lezen (ticketshop laadt via JavaScript); bovenstaande komt uit de uitgelezen controle van 27-11-2026.",
         "weekenden_gecontroleerd": [
           "28–29 nov",
           "5–6 dec",
@@ -42109,14 +42144,6 @@
           "19–20 dec"
         ],
         "eerste_vrije_tijdslot": [
-          {
-            "datum": "2026-11-28",
-            "tijd": "11:00"
-          },
-          {
-            "datum": "2026-11-29",
-            "tijd": "11:00"
-          },
           {
             "datum": "2026-12-05",
             "tijd": "11:00"
@@ -42195,7 +42222,7 @@
         "nodig": "onbekend",
         "ticket_url": "https://tickets.groningermuseum.nl/nl/tickets",
         "gecontroleerd_op": "2026-11-27T09:30:00+01:00",
-        "beschikbaarheid": "Ticketshop uitgelezen op 27-11-2026: dagtickets zonder tijdslot; geen uitverkochte of geblokkeerde dagen in de weekenden 28–29 nov, 5–6 dec, 12–13 dec, 19–20 dec. Je kunt dus binnen de openingstijden vanaf 11:00 binnenlopen (ruim 2,5–3 uur tot sluiting).",
+        "beschikbaarheid": "Ticketshop uitgelezen op 27-11-2026: dagtickets zonder tijdslot; geen uitverkochte of geblokkeerde dagen in de weekenden 28–29 nov, 5–6 dec, 12–13 dec, 19–20 dec. Je kunt dus binnen de openingstijden vanaf 11:00 binnenlopen (ruim 2,5–3 uur tot sluiting). Op 04-12-2026 is de datumkeuze niet opnieuw uit te lezen (ticketshop laadt via JavaScript); bovenstaande komt uit de uitgelezen controle van 27-11-2026.",
         "weekenden_gecontroleerd": [
           "28–29 nov",
           "5–6 dec",
@@ -42203,14 +42230,6 @@
           "19–20 dec"
         ],
         "eerste_vrije_tijdslot": [
-          {
-            "datum": "2026-11-28",
-            "tijd": "11:00"
-          },
-          {
-            "datum": "2026-11-29",
-            "tijd": "11:00"
-          },
           {
             "datum": "2026-12-05",
             "tijd": "11:00"
@@ -42339,7 +42358,7 @@
         "nodig": "onbekend",
         "ticket_url": "https://tickets.groningermuseum.nl/nl/tickets",
         "gecontroleerd_op": "2026-11-27T09:30:00+01:00",
-        "beschikbaarheid": "Ticketshop uitgelezen op 27-11-2026: dagtickets zonder tijdslot; geen uitverkochte of geblokkeerde dagen in de weekenden 28–29 nov, 5–6 dec, 12–13 dec, 19–20 dec. Je kunt dus binnen de openingstijden vanaf 11:00 binnenlopen (ruim 2,5–3 uur tot sluiting).",
+        "beschikbaarheid": "Ticketshop uitgelezen op 27-11-2026: dagtickets zonder tijdslot; geen uitverkochte of geblokkeerde dagen in de weekenden 28–29 nov, 5–6 dec, 12–13 dec, 19–20 dec. Je kunt dus binnen de openingstijden vanaf 11:00 binnenlopen (ruim 2,5–3 uur tot sluiting). Op 04-12-2026 is de datumkeuze niet opnieuw uit te lezen (ticketshop laadt via JavaScript); bovenstaande komt uit de uitgelezen controle van 27-11-2026.",
         "weekenden_gecontroleerd": [
           "28–29 nov",
           "5–6 dec",
@@ -42347,14 +42366,6 @@
           "19–20 dec"
         ],
         "eerste_vrije_tijdslot": [
-          {
-            "datum": "2026-11-28",
-            "tijd": "11:00"
-          },
-          {
-            "datum": "2026-11-29",
-            "tijd": "11:00"
-          },
           {
             "datum": "2026-12-05",
             "tijd": "11:00"
@@ -42480,7 +42491,7 @@
         "nodig": "onbekend",
         "ticket_url": "https://tickets.groningermuseum.nl/nl/tickets",
         "gecontroleerd_op": "2026-11-27T09:30:00+01:00",
-        "beschikbaarheid": "Ticketshop uitgelezen op 27-11-2026: dagtickets zonder tijdslot; geen uitverkochte of geblokkeerde dagen in de weekenden 28–29 nov, 5–6 dec, 12–13 dec, 19–20 dec. Je kunt dus binnen de openingstijden vanaf 11:00 binnenlopen (ruim 2,5–3 uur tot sluiting).",
+        "beschikbaarheid": "Ticketshop uitgelezen op 27-11-2026: dagtickets zonder tijdslot; geen uitverkochte of geblokkeerde dagen in de weekenden 28–29 nov, 5–6 dec, 12–13 dec, 19–20 dec. Je kunt dus binnen de openingstijden vanaf 11:00 binnenlopen (ruim 2,5–3 uur tot sluiting). Op 04-12-2026 is de datumkeuze niet opnieuw uit te lezen (ticketshop laadt via JavaScript); bovenstaande komt uit de uitgelezen controle van 27-11-2026.",
         "weekenden_gecontroleerd": [
           "28–29 nov",
           "5–6 dec",
@@ -42488,14 +42499,6 @@
           "19–20 dec"
         ],
         "eerste_vrije_tijdslot": [
-          {
-            "datum": "2026-11-28",
-            "tijd": "11:00"
-          },
-          {
-            "datum": "2026-11-29",
-            "tijd": "11:00"
-          },
           {
             "datum": "2026-12-05",
             "tijd": "11:00"
@@ -42633,7 +42636,7 @@
         "nodig": "onbekend",
         "ticket_url": "https://tickets.groningermuseum.nl/nl/tickets",
         "gecontroleerd_op": "2026-11-27T09:30:00+01:00",
-        "beschikbaarheid": "Ticketshop uitgelezen op 27-11-2026: dagtickets zonder tijdslot; geen uitverkochte of geblokkeerde dagen in de weekenden 28–29 nov, 5–6 dec, 12–13 dec, 19–20 dec. Je kunt dus binnen de openingstijden vanaf 11:00 binnenlopen (ruim 2,5–3 uur tot sluiting).",
+        "beschikbaarheid": "Ticketshop uitgelezen op 27-11-2026: dagtickets zonder tijdslot; geen uitverkochte of geblokkeerde dagen in de weekenden 28–29 nov, 5–6 dec, 12–13 dec, 19–20 dec. Je kunt dus binnen de openingstijden vanaf 11:00 binnenlopen (ruim 2,5–3 uur tot sluiting). Op 04-12-2026 is de datumkeuze niet opnieuw uit te lezen (ticketshop laadt via JavaScript); bovenstaande komt uit de uitgelezen controle van 27-11-2026.",
         "weekenden_gecontroleerd": [
           "28–29 nov",
           "5–6 dec",
@@ -42641,14 +42644,6 @@
           "19–20 dec"
         ],
         "eerste_vrije_tijdslot": [
-          {
-            "datum": "2026-11-28",
-            "tijd": "11:00"
-          },
-          {
-            "datum": "2026-11-29",
-            "tijd": "11:00"
-          },
           {
             "datum": "2026-12-05",
             "tijd": "11:00"
@@ -43394,7 +43389,7 @@
       "titel": "De kunst van het transformeren",
       "startdatum": "2026-07-04",
       "einddatum": "2026-11-29",
-      "status": "lopend",
+      "status": "afgelopen",
       "beschrijving": "Op het toneel is niets wat het lijkt. Rollen, maskers, kostuums en decors kunnen identiteiten vergroten, verscherpen of juist verbergen. De Theatercollectie van het Allard Pierson bevat een schat aan materiaal, van kostuums en foto’s tot audio en decorontwerpen.",
       "verhaal_kunstenaar": "In De kunst van het transformeren staan drie verschillende onderwerpen centraal: crossdressing, het Slingelandt-toneel en het leven van revuester Louisette. Deze geschiedenissen inspireren ook hedendaagse makers. Zo legt fotograaf Diana Blok acteurs op de gevoelige plaat vast, verkleed in hun droomrol van het andere geslacht. Kunstenaar Arne Hendriks onderzoekt de diepere betekenis achter de decorwisselingen van het Slingelandt-toneel.",
       "tags": [
@@ -43741,7 +43736,7 @@
         "Thomas Bollen"
       ],
       "startdatum": "2026-06-30",
-      "einddatum": "2027-01-04",
+      "einddatum": "2027-01-10",
       "status": "lopend",
       "beschrijving": "De wooncrisis staat hoog op de maatschappelijke en politieke agenda. Volgens cartograaf Carlijn Kingma en onderzoeksjournalist Thomas Bollen is die crisis het resultaat van politieke en economische keuzes.",
       "verhaal_kunstenaar": "In de grote, uiterst gedetailleerde tekening De machinerie van de volkshuisvesting brengt Kingma de belangrijkste spelers, mechanismen en mogelijke ingrepen in de woningmarkt in kaart. De gelijknamige tentoonstelling is vanaf 30 juni 2026 te zien in Singer Laren, waar de originele cartografie van dit project voor het eerst in een museum wordt gepresenteerd.",
@@ -43794,7 +43789,8 @@
         ]
       },
       "bron_url": "https://www.museum.nl/nl/singer-laren/tentoonstelling/carlijn-kingma-de-machinerie-van-de-volkshuisvesting",
-      "museumnl_url": "https://www.museum.nl/nl/singer-laren/tentoonstelling/carlijn-kingma-de-machinerie-van-de-volkshuisvesting"
+      "museumnl_url": "https://www.museum.nl/nl/singer-laren/tentoonstelling/carlijn-kingma-de-machinerie-van-de-volkshuisvesting",
+      "looptijd_tekst": "30 juni 2026 t/m 10 januari 2027"
     },
     {
       "id": "singer-herman-kruyder-expressionist-van-de-ziel",
@@ -44063,15 +44059,15 @@
         "toelichting": "Museumkaart geldig, geen toeslag vermeld."
       },
       "reserveren": {
-        "nodig": "onbekend",
+        "nodig": "niet nodig",
         "ticket_url": "https://cobra-museum.nl/tickets/",
-        "gecontroleerd_op": "2026-11-27T09:30:00+01:00",
-        "beschikbaarheid": "ticketshop niet uitleesbaar (de datum- en tijdslotkeuze zit achter een bestelstap die zonder browsersessie niet uit te lezen is; zie ticketlink)",
+        "gecontroleerd_op": "2026-12-04T09:30:00+01:00",
+        "beschikbaarheid": "Geen reservering nodig volgens cobra-museum.nl (04-12-2026); tickets met datum via de ticketlink.",
         "weekenden_gecontroleerd": [
-          "28–29 nov",
           "5–6 dec",
           "12–13 dec",
-          "19–20 dec"
+          "19–20 dec",
+          "26–27 dec"
         ]
       },
       "bron_url": "https://www.museum.nl/nl/museum-cobra/tentoonstelling/cobra-more-than-human",
@@ -44650,7 +44646,7 @@
       "titel": "World Press Photo 2026",
       "startdatum": "2026-10-30",
       "einddatum": "2026-11-29",
-      "status": "lopend",
+      "status": "afgelopen",
       "beschrijving": "De World Press Photo Tentoonstelling 2026 toont de beste en meest betekenisvolle pers- en documentairefotografie van het afgelopen jaar, geselecteerd door een onafhankelijke jury.",
       "verhaal_kunstenaar": "De 42 winnende beelden en verhalen brengen uiteenlopende onderwerpen samen: van oorlog en migratie tot sociale, politieke en ecologische vraagstukken, en hoopvolle verhalen uit alle delen van de wereld. Samen laten ze zien hoe fotografie verschillende perspectieven zichtbaar maakt en complexe verhalen dichterbij brengt. De hoogste onderscheiding is dit jaar toegekend aan de Amerikaanse fotograaf Carol Guzy voor Separated by ICE. De foto toont Cocha en haar drie kinderen nadat haar echtgenoot Luis, een Ecuadoriaanse migrant, na een immigratiezitting in New York werd aangehouden door ICE.",
       "tags": [
@@ -44658,13 +44654,7 @@
       ],
       "fotos": [
         {
-          "url": "https://cdn.museum.nl/assets/4da16999-4dc2-44bc-b339-e542b9def4e3?w=1920&c=8b0914799ac7a332f29900d0b105b2387ffd166f0d318b4270a4725c217760fc",
-          "bron": "https://www.museum.nl/nl/fotomuseum-hilversum/tentoonstelling/world-press-photo-2026",
-          "credit": "Fotomuseum Hilversum (museum.nl)",
-          "beschrijving": "Beeld uit tentoonstelling ‘World Press Photo 2026’",
-          "breedte": 1620,
-          "hoogte": 1080,
-          "bijschrift": "Beeld uit tentoonstelling ‘World Press Photo 2026’"
+          "url": "https://cdn.museum.nl/assets/4da16999-4dc2-44bc-b339-e542b9def4e3?w=1920&c=8b0914799ac7a332f29900d0b105b2387ffd166f0d318b4270a4725c217760fc"
         },
         {
           "url": "https://cdn.museum.nl/assets/a7455fed-698b-402e-8f21-f2018d5981ce?w=800&h=600&c=81c367c9840706c493d63d4a693e43905526372cfe2916fa1a906c7199f0be62",
@@ -44731,7 +44721,50 @@
       ],
       "fotos": [
         {
-          "url": "https://cdn.museum.nl/assets/f5a576c4-cf33-4d44-b40c-081fe4a2219b?w=1920&c=b583f6b15195b044f5603aac6d578a5ebf39fdf48555bb5c4cc7b6413ba3ab33"
+          "url": "https://cdn.museum.nl/assets/f5a576c4-cf33-4d44-b40c-081fe4a2219b?w=1920&c=b583f6b15195b044f5603aac6d578a5ebf39fdf48555bb5c4cc7b6413ba3ab33",
+          "bron": "https://www.museum.nl/nl/fotomuseum-hilversum/tentoonstelling/blos-een-ontmoeting-in-kleur-textiel-en-fotografie",
+          "credit": "Fotomuseum Hilversum (museum.nl)",
+          "beschrijving": "Beeld uit tentoonstelling ‘BLOS – Een ontmoeting in kleur, textiel en fotografie’",
+          "breedte": 1518,
+          "hoogte": 1130,
+          "bijschrift": "Beeld uit tentoonstelling ‘BLOS – Een ontmoeting in kleur, textiel en fotografie’"
+        },
+        {
+          "url": "https://cdn.museum.nl/assets/a7455fed-698b-402e-8f21-f2018d5981ce?w=800&h=600&c=81c367c9840706c493d63d4a693e43905526372cfe2916fa1a906c7199f0be62",
+          "bron": "https://www.museum.nl/nl/fotomuseum-hilversum/tentoonstelling/blos-een-ontmoeting-in-kleur-textiel-en-fotografie",
+          "credit": "Fotomuseum Hilversum (museum.nl)",
+          "breedte": 800,
+          "hoogte": 600
+        },
+        {
+          "url": "https://cdn.museum.nl/assets/4da16999-4dc2-44bc-b339-e542b9def4e3?w=800&h=600&c=1e29a0fbd3ce6e0c4909b777c6f011aa2627c21fec812ce81800bd8f94cb05ff",
+          "bron": "https://www.museum.nl/nl/fotomuseum-hilversum/tentoonstelling/blos-een-ontmoeting-in-kleur-textiel-en-fotografie",
+          "credit": "Fotomuseum Hilversum (museum.nl)",
+          "breedte": 800,
+          "hoogte": 600
+        },
+        {
+          "url": "https://cdn.museum.nl/assets/94768d2f-4193-4a06-85af-9663104cb4d9?w=800&h=600&c=013d9c04290b6fb0803eee9f72bdd8397904c8e171a2bf8bf3ef19880c0be5e8",
+          "bron": "https://www.museum.nl/nl/fotomuseum-hilversum/tentoonstelling/blos-een-ontmoeting-in-kleur-textiel-en-fotografie",
+          "credit": "Fotomuseum Hilversum (museum.nl)",
+          "breedte": 800,
+          "hoogte": 600
+        },
+        {
+          "url": "https://cdn.museum.nl/assets/8dfa32b0-251d-4b17-8dd4-ffe870521215?w=800&h=600&c=7f2638c7cb4b3e43ee3091e5dc656358037c0237962e1673d5abea74d18d9d7a",
+          "bron": "https://www.museum.nl/nl/fotomuseum-hilversum/tentoonstelling/blos-een-ontmoeting-in-kleur-textiel-en-fotografie",
+          "credit": "Fotomuseum Hilversum (museum.nl)",
+          "breedte": 800,
+          "hoogte": 600
+        },
+        {
+          "url": "https://cdn.museum.nl/assets/8c3e7666-8ff6-4584-8bc9-86185bb36ebf?w=800&h=600&c=9f216b140a4538ec22f614e23bc0c8fbd585a172eccaa07f7de6240a74001e90",
+          "bron": "https://www.museum.nl/nl/fotomuseum-hilversum/tentoonstelling/blos-een-ontmoeting-in-kleur-textiel-en-fotografie",
+          "credit": "Fotomuseum Hilversum (museum.nl)",
+          "beschrijving": "Slaapkamer van Sinterklaas",
+          "breedte": 800,
+          "hoogte": 600,
+          "bijschrift": "Slaapkamer van Sinterklaas"
         }
       ],
       "museumkaart_toeslag": {
@@ -45490,7 +45523,7 @@
       "titel": "Violette Cornelius herontdekt",
       "startdatum": "2026-11-20",
       "einddatum": "2027-02-28",
-      "status": "lopend",
+      "status": "nieuw",
       "beschrijving": "Ruim 200 werken brengen het leven en werk van fotograaf en verzetsstrijder Violette Cornelius (1919-1998) samen. Een groot deel van haar werk bleef decennialang verborgen en kwam pas aan het licht na de ontdekking van reiskoffers vol negatieven, dia’s, afdrukken en documenten.",
       "verhaal_kunstenaar": "Cornelius behoorde tot de eerste generatie vrouwen die van fotografie hun beroep maakten. Ze studeerde aan de Nieuwe Kunstschool in Amsterdam, waar ze via docenten als Paul Citroen en Paul Guermonprez in aanraking kwam met de ideeën van het Bauhaus. Tijdens de Tweede Wereldoorlog speelde Cornelius een actieve rol in het kunstenaarsverzet. Ze werkte mee aan de Persoonsbewijzencentrale, waar onder meer vervalste persoonsbewijzen werden gemaakt.",
       "tags": [
@@ -46352,7 +46385,7 @@
         "nodig": "onbekend",
         "ticket_url": "https://tickets.kunsthalkade.nl/nl/toegangstickets/tickets",
         "gecontroleerd_op": "2026-11-27T09:30:00+01:00",
-        "beschikbaarheid": "Ticketshop uitgelezen op 27-11-2026: dagtickets zonder tijdslot; geen uitverkochte of geblokkeerde dagen in de weekenden 28–29 nov, 5–6 dec, 12–13 dec, 19–20 dec. Je kunt dus binnen de openingstijden vanaf 11:00 binnenlopen (ruim 2,5–3 uur tot sluiting).",
+        "beschikbaarheid": "Ticketshop uitgelezen op 27-11-2026: dagtickets zonder tijdslot; geen uitverkochte of geblokkeerde dagen in de weekenden 28–29 nov, 5–6 dec, 12–13 dec, 19–20 dec. Je kunt dus binnen de openingstijden vanaf 11:00 binnenlopen (ruim 2,5–3 uur tot sluiting). Op 04-12-2026 is de datumkeuze niet opnieuw uit te lezen (ticketshop laadt via JavaScript); bovenstaande komt uit de uitgelezen controle van 27-11-2026.",
         "weekenden_gecontroleerd": [
           "28–29 nov",
           "5–6 dec",
@@ -46360,14 +46393,6 @@
           "19–20 dec"
         ],
         "eerste_vrije_tijdslot": [
-          {
-            "datum": "2026-11-28",
-            "tijd": "11:00"
-          },
-          {
-            "datum": "2026-11-29",
-            "tijd": "11:00"
-          },
           {
             "datum": "2026-12-05",
             "tijd": "11:00"
@@ -46401,6 +46426,13 @@
           "max_sterren": 5,
           "samenvatting": "Helen Frankenthaler leren kennen is een feestje. Het werk van Donald Judd is daarbij een blok aan het been.",
           "url": "https://www.volkskrant.nl/cultuur-media/helen-frankenthaler-leren-kennen-is-een-feestje-het-werk-van-donald-judd-is-daarbij-een-blok-aan-het-been~be04dc77/"
+        },
+        {
+          "medium": "Metropolis M",
+          "recensent": "Merthe Voorhoeve",
+          "samenvatting": "Frankenthalers kleurrijke doeken maken de meeste indruk; Judds objecten komen over als historische artefacten. De combinatie levert volgens de recensent geen interessante ontmoeting op en een solotentoonstelling van Frankenthaler was sterker geweest.",
+          "datum": "2026-11-17",
+          "url": "https://metropolism.com/nl/recensie/een-ongemakkelijk-contrast-frankenthaler-judd-bij-kunsthal-kade/"
         }
       ],
       "gemiddelde_sterren": 3.0,
@@ -46480,7 +46512,7 @@
         "nodig": "onbekend",
         "ticket_url": "https://tickets.mondriaanhuis.nl/nl/tickets",
         "gecontroleerd_op": "2026-11-27T09:30:00+01:00",
-        "beschikbaarheid": "Ticketshop uitgelezen op 27-11-2026: dagtickets zonder tijdslot; geen uitverkochte of geblokkeerde dagen in de weekenden 28–29 nov, 5–6 dec, 12–13 dec, 19–20 dec. Je kunt dus binnen de openingstijden vanaf 11:00 binnenlopen (ruim 2,5–3 uur tot sluiting).",
+        "beschikbaarheid": "Ticketshop uitgelezen op 27-11-2026: dagtickets zonder tijdslot; geen uitverkochte of geblokkeerde dagen in de weekenden 28–29 nov, 5–6 dec, 12–13 dec, 19–20 dec. Je kunt dus binnen de openingstijden vanaf 11:00 binnenlopen (ruim 2,5–3 uur tot sluiting). Op 04-12-2026 is de datumkeuze niet opnieuw uit te lezen (ticketshop laadt via JavaScript); bovenstaande komt uit de uitgelezen controle van 27-11-2026.",
         "weekenden_gecontroleerd": [
           "28–29 nov",
           "5–6 dec",
@@ -46488,14 +46520,6 @@
           "19–20 dec"
         ],
         "eerste_vrije_tijdslot": [
-          {
-            "datum": "2026-11-28",
-            "tijd": "11:00"
-          },
-          {
-            "datum": "2026-11-29",
-            "tijd": "11:00"
-          },
           {
             "datum": "2026-12-05",
             "tijd": "11:00"
@@ -46576,7 +46600,7 @@
         "nodig": "onbekend",
         "ticket_url": "https://tickets.museumamersfoort.nl/nl/tickets",
         "gecontroleerd_op": "2026-11-27T09:30:00+01:00",
-        "beschikbaarheid": "Ticketshop uitgelezen op 27-11-2026: dagtickets zonder tijdslot; geen uitverkochte of geblokkeerde dagen in de weekenden 28–29 nov, 5–6 dec, 12–13 dec, 19–20 dec. Je kunt dus binnen de openingstijden vanaf 11:00 binnenlopen (ruim 2,5–3 uur tot sluiting).",
+        "beschikbaarheid": "Ticketshop uitgelezen op 27-11-2026: dagtickets zonder tijdslot; geen uitverkochte of geblokkeerde dagen in de weekenden 28–29 nov, 5–6 dec, 12–13 dec, 19–20 dec. Je kunt dus binnen de openingstijden vanaf 11:00 binnenlopen (ruim 2,5–3 uur tot sluiting). Op 04-12-2026 is de datumkeuze niet opnieuw uit te lezen (ticketshop laadt via JavaScript); bovenstaande komt uit de uitgelezen controle van 27-11-2026.",
         "weekenden_gecontroleerd": [
           "28–29 nov",
           "5–6 dec",
@@ -46584,14 +46608,6 @@
           "19–20 dec"
         ],
         "eerste_vrije_tijdslot": [
-          {
-            "datum": "2026-11-28",
-            "tijd": "11:00"
-          },
-          {
-            "datum": "2026-11-29",
-            "tijd": "11:00"
-          },
           {
             "datum": "2026-12-05",
             "tijd": "11:00"
@@ -46684,7 +46700,7 @@
         "nodig": "onbekend",
         "ticket_url": "https://tickets.museumamersfoort.nl/nl/tickets",
         "gecontroleerd_op": "2026-11-27T09:30:00+01:00",
-        "beschikbaarheid": "Ticketshop uitgelezen op 27-11-2026: dagtickets zonder tijdslot; geen uitverkochte of geblokkeerde dagen in de weekenden 28–29 nov, 5–6 dec, 12–13 dec, 19–20 dec. Je kunt dus binnen de openingstijden vanaf 11:00 binnenlopen (ruim 2,5–3 uur tot sluiting).",
+        "beschikbaarheid": "Ticketshop uitgelezen op 27-11-2026: dagtickets zonder tijdslot; geen uitverkochte of geblokkeerde dagen in de weekenden 28–29 nov, 5–6 dec, 12–13 dec, 19–20 dec. Je kunt dus binnen de openingstijden vanaf 11:00 binnenlopen (ruim 2,5–3 uur tot sluiting). Op 04-12-2026 is de datumkeuze niet opnieuw uit te lezen (ticketshop laadt via JavaScript); bovenstaande komt uit de uitgelezen controle van 27-11-2026.",
         "weekenden_gecontroleerd": [
           "28–29 nov",
           "5–6 dec",
@@ -46692,14 +46708,6 @@
           "19–20 dec"
         ],
         "eerste_vrije_tijdslot": [
-          {
-            "datum": "2026-11-28",
-            "tijd": "11:00"
-          },
-          {
-            "datum": "2026-11-29",
-            "tijd": "11:00"
-          },
           {
             "datum": "2026-12-05",
             "tijd": "11:00"
@@ -46734,7 +46742,7 @@
       "museum_id": "museum-arnhem",
       "titel": "De wereld uitvergroot",
       "startdatum": "2026-10-10",
-      "einddatum": "2027-04-11",
+      "einddatum": "2027-04-04",
       "status": "lopend",
       "beschrijving": "In De wereld uitvergroot zijn installatiekunstwerken en andere grote, indrukwekkende kunstwerken uit de collectie van het museum te beleven. Betreed letterlijk en figuurlijk de wereld van de kunstenaar, verplaats je in andere belevingswerelden en ga op zoek naar wat ons bindt en hoop biedt.",
       "verhaal_kunstenaar": "Je maakt kennis met drie thema’s die elk een andere blik op menselijkheid bieden. In De eigen wereld staan persoonlijke ervaringen, herinneringen en gevoelens van kunstenaars centraal die herkenning oproepen. Er is werk te zien van onder anderen Raafat Ballan, Meschac Gaba, Hale Tenger en Levi van Veluw. De gezamenlijke wereld gaat over de wereld die mensen met elkaar delen.",
@@ -46772,7 +46780,8 @@
         }
       ],
       "bron_url": "https://www.museum.nl/nl/museum-arnhem/tentoonstelling/de-wereld-uitvergroot",
-      "museumnl_url": "https://www.museum.nl/nl/museum-arnhem/tentoonstelling/de-wereld-uitvergroot"
+      "museumnl_url": "https://www.museum.nl/nl/museum-arnhem/tentoonstelling/de-wereld-uitvergroot",
+      "looptijd_tekst": "10 okt. 2026 t/m 4 apr. 2027"
     },
     {
       "id": "museum-arnhem-henk-mual-kunstenaar-in-drie-werelden",
@@ -46782,7 +46791,7 @@
         "Henk Mual"
       ],
       "startdatum": "2026-09-19",
-      "einddatum": "2027-02-21",
+      "einddatum": "2027-03-07",
       "status": "lopend",
       "beschrijving": "In Henk Mual - Kunstenaar in drie werelden maak je kennis met het werk van Henk Mual (1932-2015), een kunstenaar met wortels in de Molukken, Java en Nederland. Museum Arnhem is het eerste kunstmuseum dat een overzicht van zijn werk toont.",
       "verhaal_kunstenaar": "Muals werk roept vragen op over identiteit. Kun je zijn kunst omschrijven als Moluks, Javaans of Nederlands? Of past het niet in één hokje? De tentoonstelling nodigt je uit om hierover na te denken.",
@@ -46811,14 +46820,15 @@
         ]
       },
       "bron_url": "https://www.museum.nl/nl/museum-arnhem/tentoonstelling/henk-mual-kunstenaar-in-drie-werelden",
-      "museumnl_url": "https://www.museum.nl/nl/museum-arnhem/tentoonstelling/henk-mual-kunstenaar-in-drie-werelden"
+      "museumnl_url": "https://www.museum.nl/nl/museum-arnhem/tentoonstelling/henk-mual-kunstenaar-in-drie-werelden",
+      "looptijd_tekst": "19 sep. 2026 t/m 7 mrt. 2027"
     },
     {
       "id": "museum-arnhem-ont-moeten-ontmoet-de-collectie-van-museum-arnhem",
       "museum_id": "museum-arnhem",
       "titel": "Ont-moeten – Ontmoet de collectie van Museum Arnhem",
       "startdatum": "2025-01-25",
-      "einddatum": "2027-12-31",
+      "einddatum": "2028-07-30",
       "status": "lopend",
       "beschrijving": "In de collectiepresentatie Ont-moeten gaat het om kunst en om jou. Ontmoet de collectie van Museum Arnhem en ontdek op jouw manier de verhalen achter de kunstwerken. Kijk zo door de ogen van een ander naar de wereld om je heen. Niks moet, alles mag.",
       "verhaal_kunstenaar": "Museum Arnhem staat midden in de samenleving. Ze brengen kunst naar mensen toe: vanuit het hart. Het museum zoekt daarbij steeds naar de verbinding: met jou, met de stad en met het nu. Dat is het uitgangspunt voor .",
@@ -46892,7 +46902,8 @@
         ]
       },
       "bron_url": "https://www.museum.nl/nl/museum-arnhem/tentoonstelling/ont-moeten-ontmoet-de-collectie-van-museum-arnhem",
-      "museumnl_url": "https://www.museum.nl/nl/museum-arnhem/tentoonstelling/ont-moeten-ontmoet-de-collectie-van-museum-arnhem"
+      "museumnl_url": "https://www.museum.nl/nl/museum-arnhem/tentoonstelling/ont-moeten-ontmoet-de-collectie-van-museum-arnhem",
+      "looptijd_tekst": "25 jan. 2025 t/m 30 jul. 2028"
     },
     {
       "id": "museum-arnhem-sarah-maple-dubbelleven",
@@ -46902,7 +46913,7 @@
         "Sarah Maple"
       ],
       "startdatum": "2026-10-03",
-      "einddatum": "2027-04-11",
+      "einddatum": "2027-04-04",
       "status": "lopend",
       "beschrijving": "Museum Arnhem presenteert Dubbelleven (Double Life), de eerste grote solotentoonstelling in Nederland van de Britse kunstenaar Sarah Maple (1985). Maple onderzoekt wat het betekent om moslima, kunstenaar, moeder en vrouw met een Zuidoost-Aziatische achtergrond te zijn in een westerse wereld.",
       "verhaal_kunstenaar": "Dubbelleven (Double Life) laat schilderijen, foto’s, video’s, neonwerken en collages zien die Maple tussen 2007 en nu maakte. Daarin onderzoekt ze hoe vrij mensen kunnen zijn in het uiten van hun culturele identiteit, religie en gender. Als vrouw met een islamitische en Zuidoost-Aziatische achtergrond stelt zij vragen over culturele en religieuze regels, maar ook over westerse ideeën over vrijheid en emancipatie. Ongelijkheid tussen vrouwen en mannen, zowel in de kunstwereld als in de maatschappij, speelt in haar hele oeuvre een belangrijke rol.",
@@ -46934,7 +46945,8 @@
         ]
       },
       "bron_url": "https://www.museum.nl/nl/museum-arnhem/tentoonstelling/sarah-maple-dubbelleven",
-      "museumnl_url": "https://www.museum.nl/nl/museum-arnhem/tentoonstelling/sarah-maple-dubbelleven"
+      "museumnl_url": "https://www.museum.nl/nl/museum-arnhem/tentoonstelling/sarah-maple-dubbelleven",
+      "looptijd_tekst": "3 okt. 2026 t/m 4 apr. 2027"
     },
     {
       "id": "valkhof-power-of-the-people-fernando-sanchez-castillo",
@@ -49268,20 +49280,14 @@
         "Giuseppe Mitelli"
       ],
       "einddatum": "2026-11-29",
-      "status": "lopend",
+      "status": "afgelopen",
       "beschrijving": "Wisselende presentaties uit de prentenkabinetten: Romeinse sgraffiti van Polidoro da Caravaggio, het Van Eeghen Tekenboek, satire van Giuseppe Mitelli en Japanse sprookjes.",
       "tags": [
         "oude meesters"
       ],
       "fotos": [
         {
-          "url": "https://www.rijksmuseum.nl/assets/147dde9e-c250-4ed9-b941-39800085a4e3?w=960&h=1080&fx=1190&fy=1235&c=911b02c83374c6faa087e90f879d25025cfda62bf28b029e5ac3ca0d1085181e",
-          "bron": "https://www.rijksmuseum.nl/nl/zien-en-doen/tentoonstellingen/in-de-prentenkabinetten-van-het-rijksmuseum",
-          "credit": "Rijksmuseum (rijksmuseum.nl)",
-          "beschrijving": "Beeld uit tentoonstelling ‘In de prentenkabinetten van het Rijksmuseum’",
-          "breedte": 960,
-          "hoogte": 1080,
-          "bijschrift": "Beeld uit tentoonstelling ‘In de prentenkabinetten van het Rijksmuseum’"
+          "url": "https://www.rijksmuseum.nl/assets/147dde9e-c250-4ed9-b941-39800085a4e3?w=960&h=1080&fx=1190&fy=1235&c=911b02c83374c6faa087e90f879d25025cfda62bf28b029e5ac3ca0d1085181e"
         },
         {
           "url": "https://www.rijksmuseum.nl/assets/0eb00f2c-75e9-40ce-b193-51b9b8791f11?w=1200&h=630&fx=2812&fy=1875&c=d43c3fbc9faddcaa8d3c5fa74fd7e079c599e5bc46863ff67ffd4bcf7abdb994",
@@ -49414,7 +49420,7 @@
       "titel": "Common Practice – Collaborations in Art and Design",
       "startdatum": "2026-11-28",
       "einddatum": "2027-04-04",
-      "status": "binnenkort",
+      "status": "nieuw",
       "beschrijving": "Over samenwerking in kunst en design.",
       "tags": [
         "hedendaags",
@@ -49490,7 +49496,7 @@
       "kunstenaars": [
         "Hend Samir"
       ],
-      "startdatum": "2027-03-19",
+      "startdatum": "2027-03-18",
       "einddatum": "2027-06-20",
       "status": "binnenkort",
       "beschrijving": "Presentatie van de winnaar van de ABN AMRO Kunstprijs 2026.",
@@ -49509,7 +49515,8 @@
           "28–29 nov"
         ]
       },
-      "bron_url": "https://www.stedelijk.nl/nl/tentoonstellingen/"
+      "bron_url": "https://www.stedelijk.nl/nl/tentoonstellingen/",
+      "looptijd_tekst": "18 mrt t/m 20 jun 2027"
     },
     {
       "id": "stedelijk-ibrahim-mahama-zilijafa",
@@ -49518,7 +49525,7 @@
       "kunstenaars": [
         "Ibrahim Mahama"
       ],
-      "startdatum": "2027-03-27",
+      "startdatum": "2027-03-26",
       "einddatum": "2027-08-01",
       "status": "binnenkort",
       "beschrijving": "Tentoonstelling van de Ghanese kunstenaar Ibrahim Mahama.",
@@ -49537,7 +49544,8 @@
           "28–29 nov"
         ]
       },
-      "bron_url": "https://www.stedelijk.nl/nl/tentoonstellingen/"
+      "bron_url": "https://www.stedelijk.nl/nl/tentoonstellingen/",
+      "looptijd_tekst": "26 mrt t/m 1 aug 2027"
     },
     {
       "id": "moco-robbie-williams-pride-and-self-prejudice",
@@ -50877,7 +50885,7 @@
       "titel": "They've Got Your Eyes",
       "startdatum": "2026-11-20",
       "einddatum": "2027-01-17",
-      "status": "lopend",
+      "status": "nieuw",
       "beschrijving": "In de solotentoonstelling They’ve Got Your Eyes trekt Schotse kunstenaar Rachel Maclean op kritische wijze parallellen tussen de huidige AI-boom en de industriële revolutie.",
       "tags": [
         "hedendaagse_kunst"
@@ -51792,7 +51800,7 @@
         "nodig": "onbekend",
         "ticket_url": "https://tickets.kunsthalkade.nl/nl/toegangstickets/tickets",
         "gecontroleerd_op": "2026-11-27T09:30:00+01:00",
-        "beschikbaarheid": "Ticketshop uitgelezen op 27-11-2026: dagtickets zonder tijdslot; geen uitverkochte of geblokkeerde dagen in de weekenden 28–29 nov, 5–6 dec, 12–13 dec, 19–20 dec. Je kunt dus binnen de openingstijden vanaf 11:00 binnenlopen (ruim 2,5–3 uur tot sluiting).",
+        "beschikbaarheid": "Ticketshop uitgelezen op 27-11-2026: dagtickets zonder tijdslot; geen uitverkochte of geblokkeerde dagen in de weekenden 28–29 nov, 5–6 dec, 12–13 dec, 19–20 dec. Je kunt dus binnen de openingstijden vanaf 11:00 binnenlopen (ruim 2,5–3 uur tot sluiting). Op 04-12-2026 is de datumkeuze niet opnieuw uit te lezen (ticketshop laadt via JavaScript); bovenstaande komt uit de uitgelezen controle van 27-11-2026.",
         "weekenden_gecontroleerd": [
           "28–29 nov",
           "5–6 dec",
@@ -51800,14 +51808,6 @@
           "19–20 dec"
         ],
         "eerste_vrije_tijdslot": [
-          {
-            "datum": "2026-11-28",
-            "tijd": "11:00"
-          },
-          {
-            "datum": "2026-11-29",
-            "tijd": "11:00"
-          },
           {
             "datum": "2026-12-05",
             "tijd": "11:00"
@@ -52356,7 +52356,7 @@
       "titel": "Gigabeestjes",
       "startdatum": "2026-10-10",
       "einddatum": "2026-11-30",
-      "status": "lopend",
+      "status": "afgelopen",
       "beschrijving": "Deze herfst zijn er 12 gigantisch grote kleine beestjes neergestreken in de Hortus botanicus Leiden. Een rups, slak of kakkerlak van 2,5 meter groot bijvoorbeeld. Vraag bij de entree om het infoboekje en ontmoet alle gigabeestjes zelf!",
       "museumkaart_toeslag": {
         "toeslag": false,
@@ -53620,7 +53620,7 @@
       "titel": "Brabant Modern – in het spoor van Sluijters en andere vernieuwers",
       "startdatum": "2026-05-16",
       "einddatum": "2026-11-29",
-      "status": "lopend",
+      "status": "afgelopen",
       "beschrijving": "Wat is het verhaal van de moderne kunst in Brabant? Was er sprake van een radicale breuk met de traditionele kunst, of eerder van een gestage ontwikkeling van kunstenaars die experimenteerden, observeerden en zochten naar een eigen, moderne beeldtaal? Ontdek het in Brabant Modern.",
       "tags": [
         "mode_&_textiel",
@@ -53688,7 +53688,7 @@
       "titel": "De Judaskus",
       "startdatum": "2026-05-16",
       "einddatum": "2026-11-29",
-      "status": "lopend",
+      "status": "afgelopen",
       "beschrijving": "Wat gebeurt er wanneer kunst en privéleven pijnlijk door elkaar gaan lopen? In de tentoonstelling De Judaskus staan twee schilderijen centraal met hetzelfde beladen thema: de kus van verraad.",
       "tags": [
         "schilderkunst"
@@ -53739,6 +53739,13 @@
           "credit": "Museum De Wieger (dewieger.nl)",
           "breedte": 2236,
           "hoogte": 1484
+        },
+        {
+          "url": "https://dewieger.nl/wp-content/uploads/2026/08/2aa76116-375b-4da3-98aa-adbf4e7251ae-scaled-e1788970904714.jpg",
+          "bron": "https://dewieger.nl/",
+          "credit": "Museum De Wieger (dewieger.nl)",
+          "breedte": 1487,
+          "hoogte": 1843
         },
         {
           "url": "https://dewieger.nl/wp-content/uploads/2026/08/Rene-Ziedses-Des-Plantes-Wat-ik-het-mooiste-vind-is-hoop-op-de-toekomst-Foto-Harrie-Jegerings-kopie-detail.jpg",
@@ -53810,13 +53817,6 @@
           "hoogte": 667
         },
         {
-          "url": "https://dewieger.nl/wp-content/uploads/2026/08/2aa76116-375b-4da3-98aa-adbf4e7251ae-scaled-e1788970904714.jpg",
-          "bron": "https://dewieger.nl/",
-          "credit": "Museum De Wieger (dewieger.nl)",
-          "breedte": 1487,
-          "hoogte": 1843
-        },
-        {
           "url": "https://dewieger.nl/wp-content/uploads/2026/08/Schilderen20juli2026-ByAnkiTielens36.jpg",
           "bron": "https://dewieger.nl/",
           "credit": "Museum De Wieger (dewieger.nl)",
@@ -53843,6 +53843,20 @@
           "credit": "Museum De Wieger (dewieger.nl)",
           "breedte": 4758,
           "hoogte": 3064
+        },
+        {
+          "url": "https://dewieger.nl/wp-content/uploads/2025/10/Piet-Wiegman-Stilleven-1911-1922-Olieverf-op-doek-webheader.jpg",
+          "bron": "https://dewieger.nl/",
+          "credit": "Museum De Wieger (dewieger.nl)",
+          "breedte": 2492,
+          "hoogte": 1927
+        },
+        {
+          "url": "https://dewieger.nl/wp-content/uploads/2026/08/2aa76116-375b-4da3-98aa-adbf4e7251ae-scaled-e1788970904714.jpg",
+          "bron": "https://dewieger.nl/",
+          "credit": "Museum De Wieger (dewieger.nl)",
+          "breedte": 1487,
+          "hoogte": 1843
         }
       ]
     },
@@ -53946,7 +53960,7 @@
       "titel": "Sydenham Edwards",
       "startdatum": "2026-08-25",
       "einddatum": "2026-11-29",
-      "status": "lopend",
+      "status": "afgelopen",
       "beschrijving": "Botanische tekeningen van Sydenham Edwards die in 1787 door de botanicus William Curtis als tekenaar aangesteld werd voor het tijdschrift Botanical Magazine; or, Flower-Garden Displayed. Het wordt nu nog steeds uitegeven onder de naam Curtis’s Botanical Magazine door Kew Gardens in Londen.",
       "tags": [
         "tekenkunst"
@@ -54420,7 +54434,7 @@
       "titel": "Ben je Mal",
       "startdatum": "2026-07-14",
       "einddatum": "2026-11-30",
-      "status": "lopend",
+      "status": "afgelopen",
       "beschrijving": "Heb jij je ooit afgevraagd hoe sommige alledaagse producten eigenlijk worden gemaakt? Vaak lijken ze er gewoon te zijn. Van servies tot een zonnebril: we staan zelden stil bij het ambacht en de techniek achter deze objecten.",
       "museumkaart_toeslag": {
         "toeslag": false,
@@ -55037,7 +55051,7 @@
       "titel": "Leven op en met de dijk – Marcel van den Bergh",
       "startdatum": "2026-09-30",
       "einddatum": "2026-11-29",
-      "status": "lopend",
+      "status": "afgelopen",
       "beschrijving": "Drie Gelderse fotografen kregen de opdracht om aan de hand van fotoseries het leven in het Land van Maas en Waal te tonen. De fotoserie van Marcel van den Bergh, Leven op en met de dijk, is er een van.",
       "tags": [
         "fotografie"
@@ -55130,7 +55144,7 @@
       "titel": "100 jaar Lourdesgrot Valkenburg, 1926 – 2026",
       "startdatum": "2026-05-01",
       "einddatum": "2026-11-29",
-      "status": "lopend",
+      "status": "afgelopen",
       "beschrijving": "De expositie neemt bezoekers mee door een eeuw geschiedenis van deze bijzondere plek en belicht zowel de religieuze betekenis als de culturele impact van de grot in Valkenburg aan de Geul. Een unieke plek van bezinning en geschiedenis.",
       "tags": [
         "tekenkunst",
@@ -57517,7 +57531,7 @@
       "titel": "Wit speelt Zwart. Blackface op het Nederlandse podium",
       "startdatum": "2026-12-04",
       "einddatum": "2027-07-04",
-      "status": "binnenkort",
+      "status": "nieuw",
       "beschrijving": "De tentoonstelling Wit speelt Zwart onderzoekt aan de hand van materiaal uit de theatercollectie van het Allard Pierson, aangevuld met hedendaagse kunst, hoe een ogenschijnlijk onschuldig medium als theater heeft bijgedragen aan de normalisering van blackface op de Nederlandse podia.",
       "tags": [
         "geschiedenis",
@@ -57904,7 +57918,7 @@
       "titel": "Art of Indigenous Skateboarding",
       "startdatum": "2026-11-20",
       "einddatum": "2027-09-26",
-      "status": "lopend",
+      "status": "nieuw",
       "beschrijving": "Art of Indigenous Skateboarding brengt de kunst en verhalen van Inheemse kunstenaars en skateboardgemeenschappen van het Amerikaanse continent naar Rotterdam.",
       "tags": [
         "wereldculturen",
@@ -57970,7 +57984,7 @@
       "kunstenaars": [
         "Marc Chagall"
       ],
-      "startdatum": "2027-05-15",
+      "startdatum": "2027-05-14",
       "einddatum": "2027-08-29",
       "status": "binnenkort",
       "beschrijving": "Becoming Marc Chagall: voor het eerst sinds 1957 een grote monografische tentoonstelling over Marc Chagall (1887-1985) in het Stedelijk, met uitzonderlijke internationale bruiklenen van Chagall en tijdgenoten, waarvan sommige nooit eerder in Nederland te zien waren. De tentoonstelling volgt hem van Vitebsk via Parijs, Berlijn, Moskou, Sint-Petersburg en New York tot Saint-Paul-de-Vence. Samengesteld door Nadia Abdelkaui en Sanne de Rooij.",
@@ -57996,7 +58010,7 @@
       },
       "bron_url": "https://www.stedelijk.nl/nl/tentoonstellingen/marc-chagall",
       "bron_bevestigd_op_eigen_site": true,
-      "looptijd_tekst": "15 mei t/m 29 augustus 2027",
+      "looptijd_tekst": "14 mei t/m 29 augustus 2027 (Becoming Marc Chagall)",
       "toegevoegd_in": "2026-10-30"
     },
     {
@@ -58293,7 +58307,7 @@
         "Jockum Nordström"
       ],
       "startdatum": "2027-02-06",
-      "einddatum": "2027-05-30",
+      "einddatum": "2027-05-17",
       "status": "binnenkort",
       "beschrijving": "Kunsthal KAdE toont de fantasierijke werelden van de Canadees Marcel Dzama, met sprookjesachtige tekeningen en schilderingen vol mensen, dieren en fantasiewezens, en de Zweed Jockum Nordström, die in tekeningen, aquarellen en collages het alledaagse leven licht absurdistisch verbeeldt.",
       "tags": [
@@ -58318,7 +58332,7 @@
       },
       "bron_url": "https://www.kunsthalkade.nl/nl/tentoonstellingen/marcel-dzama-jockum-nordstrom/",
       "bron_bevestigd_op_eigen_site": true,
-      "looptijd_tekst": "06.02.2027 — 30.05.2027",
+      "looptijd_tekst": "06.02.2027 — 17.05.2027",
       "toegevoegd_in": "2026-10-30"
     },
     {
@@ -59031,7 +59045,7 @@
       ],
       "startdatum": "2026-11-20",
       "einddatum": "2027-04-04",
-      "status": "lopend",
+      "status": "nieuw",
       "beschrijving": "Ontdek de wereld door de ogen van de in Haarlem werkende kunstenaar Henk Metselaar.",
       "tags": [
         "hedendaagse_kunst"
@@ -59248,7 +59262,7 @@
         "nodig": "onbekend",
         "ticket_url": "https://tickets.kunsthalkade.nl/nl/toegangstickets/tickets",
         "gecontroleerd_op": "2026-11-27T09:30:00+01:00",
-        "beschikbaarheid": "Ticketshop uitgelezen op 27-11-2026: dagtickets zonder tijdslot; geen uitverkochte of geblokkeerde dagen in de weekenden 28–29 nov, 5–6 dec, 12–13 dec, 19–20 dec. Je kunt dus binnen de openingstijden vanaf 11:00 binnenlopen (ruim 2,5–3 uur tot sluiting).",
+        "beschikbaarheid": "Ticketshop uitgelezen op 27-11-2026: dagtickets zonder tijdslot; geen uitverkochte of geblokkeerde dagen in de weekenden 28–29 nov, 5–6 dec, 12–13 dec, 19–20 dec. Je kunt dus binnen de openingstijden vanaf 11:00 binnenlopen (ruim 2,5–3 uur tot sluiting). Op 04-12-2026 is de datumkeuze niet opnieuw uit te lezen (ticketshop laadt via JavaScript); bovenstaande komt uit de uitgelezen controle van 27-11-2026.",
         "weekenden_gecontroleerd": [
           "28–29 nov",
           "5–6 dec",
@@ -59256,14 +59270,6 @@
           "19–20 dec"
         ],
         "eerste_vrije_tijdslot": [
-          {
-            "datum": "2026-11-28",
-            "tijd": "11:00"
-          },
-          {
-            "datum": "2026-11-29",
-            "tijd": "11:00"
-          },
           {
             "datum": "2026-12-05",
             "tijd": "11:00"
@@ -59556,15 +59562,15 @@
         "toelichting": "Museumkaart geldig (museum)."
       },
       "reserveren": {
-        "nodig": "onbekend",
+        "nodig": "niet nodig",
         "ticket_url": "https://cobra-museum.nl/tickets/",
-        "gecontroleerd_op": "2026-11-27T09:30:00+01:00",
-        "beschikbaarheid": "ticketshop niet uitleesbaar (de datum- en tijdslotkeuze zit achter een bestelstap die zonder browsersessie niet uit te lezen is; zie ticketlink)",
+        "gecontroleerd_op": "2026-12-04T09:30:00+01:00",
+        "beschikbaarheid": "Geen reservering nodig volgens cobra-museum.nl (04-12-2026); tickets met datum via de ticketlink.",
         "weekenden_gecontroleerd": [
-          "28–29 nov",
           "5–6 dec",
           "12–13 dec",
-          "19–20 dec"
+          "19–20 dec",
+          "26–27 dec"
         ]
       },
       "bron_url": "https://cobra-museum.nl/tentoonstelling/pat-oleszko-fool-disclosure/",
@@ -59599,15 +59605,15 @@
         "toelichting": "Museumkaart geldig (museum)."
       },
       "reserveren": {
-        "nodig": "onbekend",
+        "nodig": "niet nodig",
         "ticket_url": "https://cobra-museum.nl/tickets/",
-        "gecontroleerd_op": "2026-11-27T09:30:00+01:00",
-        "beschikbaarheid": "ticketshop niet uitleesbaar (de datum- en tijdslotkeuze zit achter een bestelstap die zonder browsersessie niet uit te lezen is; zie ticketlink)",
+        "gecontroleerd_op": "2026-12-04T09:30:00+01:00",
+        "beschikbaarheid": "Geen reservering nodig volgens cobra-museum.nl (04-12-2026); tickets met datum via de ticketlink.",
         "weekenden_gecontroleerd": [
-          "28–29 nov",
           "5–6 dec",
           "12–13 dec",
-          "19–20 dec"
+          "19–20 dec",
+          "26–27 dec"
         ]
       },
       "bron_url": "https://cobra-museum.nl/tentoonstelling/mette-sterre/",
@@ -59669,7 +59675,7 @@
       ],
       "startdatum": "2026-11-28",
       "einddatum": "2027-05-17",
-      "status": "binnenkort",
+      "status": "nieuw",
       "beschrijving": "Museum MORE is thuisbasis voor de winnaars van de Jeanne Oosting Prijs. In 2026 zijn dat Caren van Herwaarden en Robert Zandvliet. Werk van beide prijswinnaars is te zien in het kabinet van MORE Gorssel.",
       "tags": [
         "schilderkunst"
@@ -59745,7 +59751,7 @@
       ],
       "startdatum": "2026-11-10",
       "einddatum": "2026-11-29",
-      "status": "lopend",
+      "status": "afgelopen",
       "beschrijving": "Muzikant Thomas Azier is dit jaar artist-in-residence van November Music. Als onderdeel van zijn residentie presenteert Azier samen met art director Ellen Treasure en kunstenaar en fotograaf Jesper Boot de audiovisuele installatie PANORAMA in Design Museum Den Bosch.",
       "tags": [
         "installatie",
@@ -59777,7 +59783,7 @@
       "titel": "SO'26 - Selection of Dutch Photography",
       "startdatum": "2026-12-04",
       "einddatum": "2027-01-03",
-      "status": "binnenkort",
+      "status": "nieuw",
       "beschrijving": "Ontdek het werk van de 15 winnaars van SO’26. De selectie weerspiegelt de diversiteit van de Nederlandse fotografie, met uiteenlopende beeldtalen: van poëtische fantasie en intieme portretten tot observerend werk en experiment met kleur en materiaal.",
       "tags": [
         "fotografie"
@@ -60235,7 +60241,7 @@
       ],
       "startdatum": "2026-12-04",
       "einddatum": "2027-01-24",
-      "status": "binnenkort",
+      "status": "nieuw",
       "beschrijving": "Water, steen, schimmels, licht, planten, dieren en mensen reageren constant op elkaar. De natuur spreekt niet met één stem, maar via een eindeloos verweven netwerk waarin alles met elkaar verbonden is. Door middel van fotografie heeft Darnisha Daniël (1996) deze natuurlijke verbintenissen vastgelegd",
       "tags": [
         "fotografie",
@@ -60315,7 +60321,7 @@
       ],
       "startdatum": "2026-10-07",
       "einddatum": "2026-11-29",
-      "status": "lopend",
+      "status": "afgelopen",
       "beschrijving": "In het jaar waarin de Museumvereniging haar 100-jarig bestaan viert brengen museumprofessionals uit heel Nederland samen een krachtige boodschap van verbinding, inclusie en zichtbaarheid onder het motto ‘We Are All Works of Art.’",
       "tags": [
         "mode",
@@ -60913,7 +60919,7 @@
       ],
       "startdatum": "2026-12-03",
       "einddatum": "2027-06-26",
-      "status": "binnenkort",
+      "status": "nieuw",
       "beschrijving": "Tentoonstelling van de genomineerden voor de Prix de Rome Architectuur 2026: Dérive (Hedwig van der Linden en Kevin Westerveld), Maarten Plomp en Iris van der Wal, Namelok (Wiegert Ambagts en Kaj van Boheemen) en Słodka x Zatta (Izabela Słodka en Federica Zatta). Zij reageren op het thema Terminal Velocity: verandert de wereld die architecten zelf mede vormgaven sneller dan zij kunnen bijhouden?",
       "verhaal_kunstenaar": "Het thema is ontleend aan het natuurkundige begrip terminal velocity, de maximale snelheid van een voorwerp in vrije val. De vraag: hebben architecten hun eigen ‘terminale snelheid’ bereikt, en hoe kunnen ze nog waarmaken wat architectuur belooft, een beter leven dankzij goed ontwerp?",
       "tags": [
@@ -60992,7 +60998,7 @@
       ],
       "startdatum": "2026-11-20",
       "einddatum": "2027-02-07",
-      "status": "lopend",
+      "status": "nieuw",
       "beschrijving": "Groepstentoonstelling, geïnitieerd door Rustan Söderling, over geïmproviseerde vormen van verbinding en verwantschap in een samenleving waarvan de gemeenschappelijke structuren uit elkaar beginnen te vallen. Met videowerken, sculpturen, een installatie en digitale tekeningen van Jame St. Findlay, Michelle Chang Qin, Rosa Klerkx, Bin Koh, John Smith, Rustan Söderling, Dan Walwin en Andoni Zamora.",
       "verhaal_kunstenaar": "De werken staan in een schaars verlichte ruimte die werkt als tijdelijke wachtkamer. De hoofdpersonages ontwikkelen eigen, soms ongemakkelijke of melancholisch-humoristische logica’s om grip te krijgen op een weerbarstige wereld: altijd menselijk, zonder alarmisme.",
       "tags": [
@@ -61016,7 +61022,7 @@
       "titel": "Vorstelijke Kerst, gast aan tafel!",
       "startdatum": "2026-12-01",
       "einddatum": "2027-01-03",
-      "status": "binnenkort",
+      "status": "nieuw",
       "beschrijving": "Museum Huis Doorn laat zien hoe ex-keizer Wilhelm II en zijn familie kerst vierden, eerst als keizer in Potsdam en later in ballingschap in Doorn: rijk versierde keizerlijke interieurs, een feestelijk gedekte tafel, keizerlijke serviezen, verguld bestek, tafelstukken van biscuitporselein, de galajapon van ex-keizerin Auguste Viktoria en het marine-uniform van Wilhelm II.",
       "tags": [
         "cultuurgeschiedenis",
@@ -61401,9 +61407,14 @@
       ],
       "fotos": [
         {
-          "url": "https://www.kunstinstituutmelly.nl/images/High_Res_Moshekwa_Langa_exhibition_opening_24_October_70_of_130_1__2.jpg?w=2000",
-          "breedte": 2000,
-          "hoogte": 1334
+          "url": "https://www.kunstinstituutmelly.nl/images/High_Res_Moshekwa_Langa_exhibition_opening_24_October_70_of_130_1__2.jpg?w=2000"
+        },
+        {
+          "url": "https://cdn.museum.nl/assets/c28afd7c-b2c4-4360-a8c7-b6ac7a836842?w=1200&c=ae2a31a34b12372222784c27e0e64d66723190a81f00bd3f32cdbf24d8640f4e",
+          "bron": "https://www.museum.nl/nl/kunstinstituut-melly/tentoonstelling/george-mahashe-vuragelameshoga-lelago-la-vakhegulu",
+          "credit": "Kunstinstituut Melly (museum.nl)",
+          "breedte": 1200,
+          "hoogte": 801
         },
         {
           "url": "https://www.kunstinstituutmelly.nl/images/2026.10.25_Opening_Moshekwa_Langa_KiM_LW_114.jpg?w=2000",
@@ -61463,9 +61474,14 @@
       ],
       "fotos": [
         {
-          "url": "https://www.kunstinstituutmelly.nl/images/High_Res_Moshekwa_Langa_exhibition_opening_24_October_113_of_130_1__2.jpg?w=2000",
-          "breedte": 2000,
-          "hoogte": 1334
+          "url": "https://www.kunstinstituutmelly.nl/images/High_Res_Moshekwa_Langa_exhibition_opening_24_October_113_of_130_1__2.jpg?w=2000"
+        },
+        {
+          "url": "https://cdn.museum.nl/assets/d2148c9e-f8d3-46b0-b1e8-2ba58114d4e5?w=1200&c=32253450b2392958908867122849cf6a1ece399d15954c9822893f13d43cd152",
+          "bron": "https://www.museum.nl/nl/kunstinstituut-melly/tentoonstelling/a-timeline",
+          "credit": "Kunstinstituut Melly (museum.nl)",
+          "breedte": 1200,
+          "hoogte": 800
         },
         {
           "url": "https://www.kunstinstituutmelly.nl/images/High_Res_Moshekwa_Langa_exhibition_opening_24_October_37_of_130_.jpg?w=2000",
@@ -61512,6 +61528,8 @@
       "fotos": [
         {
           "url": "https://dewieger.nl/wp-content/uploads/2026/08/Rene-Ziedses-Des-Plantes-Wat-ik-het-mooiste-vind-is-hoop-op-de-toekomst-Foto-Harrie-Jegerings-kopie-detail-scaled.jpg",
+          "bron": "https://dewieger.nl/tentoonstelling/in-de-ateliers-rene-ziedses-des-plantes/",
+          "credit": "Museum De Wieger (dewieger.nl)",
           "breedte": 1719,
           "hoogte": 2560
         },
@@ -61581,9 +61599,7 @@
       ],
       "fotos": [
         {
-          "url": "https://panorama-mesdag.nl/media/images/Lancering_Mixed_Mesdag_-_Rarri_Ja.2e16d0ba.fill-1200x630.jpg",
-          "breedte": 1200,
-          "hoogte": 630
+          "url": "https://panorama-mesdag.nl/media/images/Lancering_Mixed_Mesdag_-_Rarri_Ja.2e16d0ba.fill-1200x630.jpg"
         },
         {
           "url": "https://cdn.museum.nl/assets/cb730ae3-ff32-4c98-852f-c70c34e7ccb1?w=1200&x=883&y=0&cropWidth=5752&cropHeight=2876&c=6e43996d29541c515dcfc735ef419b5d2b6f86946a9f01fb3c71b93e4ffa354f",
@@ -61647,9 +61663,16 @@
       ],
       "fotos": [
         {
-          "url": "https://panorama-mesdag.nl/media/images/Raquel_Maulwurf_Black_sea_II_153_.2e16d0ba.fill-1200x630.jpg",
+          "url": "https://panorama-mesdag.nl/media/images/Raquel_Maulwurf_Black_sea_II_153_.2e16d0ba.fill-1200x630.jpg"
+        },
+        {
+          "url": "https://cdn.museum.nl/assets/604367b7-8303-4e81-a396-374a80a2fb29?w=1200&c=1dfc6ea1267843c60e776f39808e3a8884c7df28c44bc41dc88b38219ea60fed",
+          "bron": "https://www.museum.nl/nl/museum-panorama-mesdag/tentoonstelling/mixed-mesdag-raquel-maulwurf",
+          "credit": "Panorama Mesdag (museum.nl)",
+          "beschrijving": "Raquel Maulwurf, Black sea II, houtskool pastel op museumkarton, 2011",
           "breedte": 1200,
-          "hoogte": 630
+          "hoogte": 696,
+          "bijschrift": "Raquel Maulwurf, Black sea II, houtskool pastel op museumkarton, 2011"
         }
       ],
       "museumkaart_toeslag": {
@@ -61680,9 +61703,7 @@
       ],
       "fotos": [
         {
-          "url": "https://panorama-mesdag.nl/media/images/Hendrik_Willem_Mesdag_The_return_.2e16d0ba.fill-1200x630.jpg",
-          "breedte": 1200,
-          "hoogte": 630
+          "url": "https://panorama-mesdag.nl/media/images/Hendrik_Willem_Mesdag_The_return_.2e16d0ba.fill-1200x630.jpg"
         },
         {
           "url": "https://cdn.museum.nl/assets/ac39b046-a7b2-4201-b1d2-12886828061d?w=1200&c=f8e31226d5cf8076a88d940523adce174947a2c23a155b346b8ab1d2d0d745c9",
@@ -61726,9 +61747,16 @@
       ],
       "fotos": [
         {
-          "url": "https://www.museumvlaardingen.nl/Portals/0/adam/Swiper/ttK9LJdj3kiD6VQjykEfYg/Image/ROMI%20Palestijnen%20aug%201964%20-%202.jpg",
-          "breedte": 2188,
-          "hoogte": 1665
+          "url": "https://www.museumvlaardingen.nl/Portals/0/adam/Swiper/ttK9LJdj3kiD6VQjykEfYg/Image/ROMI%20Palestijnen%20aug%201964%20-%202.jpg"
+        },
+        {
+          "url": "https://cdn.museum.nl/assets/0f547c25-4b66-4d52-97ae-3b2f1a1fb30f?w=1200&c=d8dd409ef2de3c29b3a14be26ea1287ada5df7e8abc92196368cac85c1f9cecd",
+          "bron": "https://www.museum.nl/nl/museum-vlaardingen/tentoonstelling/verhalen-van-palestijnse-vlaardingers",
+          "credit": "Museum Vlaardingen (museum.nl)",
+          "beschrijving": "Palestijnse arbeidskrachten bij de ROMI-fabriek in Vlaardingen, augustus 1964. Foto: privécollectie.",
+          "breedte": 1200,
+          "hoogte": 913,
+          "bijschrift": "Palestijnse arbeidskrachten bij de ROMI-fabriek in Vlaardingen, augustus 1964. Foto: privécollectie."
         },
         {
           "url": "https://www.museumvlaardingen.nl/Portals/0/adam/Swiper/V27_6q0q-EGVMy9RggC6Xw/Image/Finan2.jpg",
@@ -62026,9 +62054,7 @@
       ],
       "fotos": [
         {
-          "url": "https://www.vangoghmuseum.nl/assets/50bef041-8214-4782-958d-7afc3efcc473?w=1280&h=720&x=413&y=496&cropWidth=2939&cropHeight=2196&c=b53911fd504fb2a6a13313751b636f753e732e65ae881426355f070888ea9d65",
-          "breedte": 1280,
-          "hoogte": 720
+          "url": "https://www.vangoghmuseum.nl/assets/50bef041-8214-4782-958d-7afc3efcc473?w=1280&h=720&x=413&y=496&cropWidth=2939&cropHeight=2196&c=b53911fd504fb2a6a13313751b636f753e732e65ae881426355f070888ea9d65"
         }
       ],
       "museumkaart_toeslag": {
@@ -62186,9 +62212,7 @@
       ],
       "fotos": [
         {
-          "url": "https://www.jopiehuismanmuseum.nl/media/390/General/activiteit/1382/media/1920x1080xfit@70/Hans%20op%20de%20Beeck,%20Moon%20and%20Stars,%202026.jpg",
-          "breedte": 1280,
-          "hoogte": 468
+          "url": "https://www.jopiehuismanmuseum.nl/media/390/General/activiteit/1382/media/1920x1080xfit@70/Hans%20op%20de%20Beeck,%20Moon%20and%20Stars,%202026.jpg"
         },
         {
           "url": "https://www.jopiehuismanmuseum.nl/media/390/NL/Afbeeldingen/Nachtvondst/original/Nachtvondst_15.jpg",
@@ -62244,9 +62268,7 @@
       ],
       "fotos": [
         {
-          "url": "https://www.nationaalglasmuseum.nl/wp/wp-content/uploads/2026/10/Vooraankondiging-Kraal-na-kraal-1200x675-1-1200x675.jpg",
-          "breedte": 1200,
-          "hoogte": 675
+          "url": "https://www.nationaalglasmuseum.nl/wp/wp-content/uploads/2026/10/Vooraankondiging-Kraal-na-kraal-1200x675-1-1200x675.jpg"
         }
       ],
       "museumkaart_toeslag": {
@@ -62276,9 +62298,7 @@
       ],
       "fotos": [
         {
-          "url": "https://www.nationaalglasmuseum.nl/wp/wp-content/uploads/2026/11/Beaded-basketball-black-close-up-1200px-1200x675.jpg",
-          "breedte": 1200,
-          "hoogte": 675
+          "url": "https://www.nationaalglasmuseum.nl/wp/wp-content/uploads/2026/11/Beaded-basketball-black-close-up-1200px-1200x675.jpg"
         }
       ],
       "museumkaart_toeslag": {
@@ -62308,9 +62328,7 @@
       ],
       "fotos": [
         {
-          "url": "https://www.nationaalglasmuseum.nl/wp/wp-content/uploads/2026/11/Chequita-Nahar-Foto-Ben-Deiman-LR-1200x675.jpg",
-          "breedte": 1200,
-          "hoogte": 675
+          "url": "https://www.nationaalglasmuseum.nl/wp/wp-content/uploads/2026/11/Chequita-Nahar-Foto-Ben-Deiman-LR-1200x675.jpg"
         }
       ],
       "museumkaart_toeslag": {
@@ -62340,9 +62358,7 @@
       ],
       "fotos": [
         {
-          "url": "https://www.nationaalglasmuseum.nl/wp/wp-content/uploads/2026/11/Esther-Jiskoot-Foto-Ben-Deiman-LR-1200x675.jpg",
-          "breedte": 1200,
-          "hoogte": 675
+          "url": "https://www.nationaalglasmuseum.nl/wp/wp-content/uploads/2026/11/Esther-Jiskoot-Foto-Ben-Deiman-LR-1200x675.jpg"
         }
       ],
       "museumkaart_toeslag": {
@@ -62372,9 +62388,7 @@
       ],
       "fotos": [
         {
-          "url": "https://www.nationaalglasmuseum.nl/wp/wp-content/uploads/2026/11/Regula-Maria-Muller-Foto-Ben-Deiman-LR-1200x675.jpg",
-          "breedte": 1200,
-          "hoogte": 675
+          "url": "https://www.nationaalglasmuseum.nl/wp/wp-content/uploads/2026/11/Regula-Maria-Muller-Foto-Ben-Deiman-LR-1200x675.jpg"
         }
       ],
       "museumkaart_toeslag": {
@@ -62401,9 +62415,7 @@
       ],
       "fotos": [
         {
-          "url": "https://www.nationaalglasmuseum.nl/wp/wp-content/uploads/2026/10/Zilverglas-beeld-groen-1200x675.jpg",
-          "breedte": 1200,
-          "hoogte": 675
+          "url": "https://www.nationaalglasmuseum.nl/wp/wp-content/uploads/2026/10/Zilverglas-beeld-groen-1200x675.jpg"
         }
       ],
       "museumkaart_toeslag": {
@@ -62522,7 +62534,7 @@
       ],
       "startdatum": "2026-12-04",
       "einddatum": "2027-02-21",
-      "status": "binnenkort",
+      "status": "nieuw",
       "beschrijving": "Justin Ugochukwu (1998), met Nigeriaanse en Indonesische roots en opgegroeid in Nederland, onderzoekt zijn gefragmenteerde culturele achtergrond en hoe koloniale erfenissen doorwerken. In zijn afstudeerwerk Unwritten, Unwoven combineert hij geluid, cyanotype-collages en batiktextiel. Brabantse Nieuwe is een reeks eerste museale solo’s van jonge kunstenaars, gratis te zien in het Koetshuis.",
       "tags": [
         "fotografie",
@@ -62609,7 +62621,7 @@
       ],
       "startdatum": "2026-11-28",
       "einddatum": "2027-03-06",
-      "status": "binnenkort",
+      "status": "nieuw",
       "beschrijving": "Orgasmagoria (2026), de nieuwe doorlopende film van Dries Verhoeven over seksuele bevrediging in het digitale tijdperk, na de wereldpremière op IDFA te zien bij Brutus. Let op: bevat expliciete erotische beelden.",
       "tags": [
         "film",
@@ -62714,11 +62726,25 @@
           "hoogte": 1920
         },
         {
+          "url": "https://stedelijkmuseumschiedam.nl/app/uploads/2026/08/CCCODT-2025-Koen-Taselaar-045-scaled-1920x1080-c-center.jpg",
+          "bron": "https://stedelijkmuseumschiedam.nl/tentoonstelling/koen-taselaar/",
+          "credit": "Stedelijk Museum Schiedam (stedelijkmuseumschiedam.nl)",
+          "breedte": 1920,
+          "hoogte": 1080
+        },
+        {
           "url": "https://stedelijkmuseumschiedam.nl/app/uploads/2026/08/Koen-web.jpg",
           "bron": "https://stedelijkmuseumschiedam.nl/tentoonstelling/koen-taselaar/",
           "credit": "Stedelijk Museum Schiedam (stedelijkmuseumschiedam.nl)",
           "breedte": 1920,
           "hoogte": 2267
+        },
+        {
+          "url": "https://stedelijkmuseumschiedam.nl/app/uploads/2026/08/CCCODT-2025-Koen-Taselaar-045-scaled-1125x405-c-center.jpg",
+          "bron": "https://stedelijkmuseumschiedam.nl/tentoonstelling/koen-taselaar/",
+          "credit": "Stedelijk Museum Schiedam (stedelijkmuseumschiedam.nl)",
+          "breedte": 1125,
+          "hoogte": 405
         }
       ],
       "museumkaart_toeslag": {
@@ -62756,6 +62782,13 @@
           "hoogte": 1707
         },
         {
+          "url": "https://stedelijkmuseumschiedam.nl/app/uploads/2026/08/Samuel-Sarmiento-Brazil-B-scaled-1920x1080-c-center.jpg",
+          "bron": "https://stedelijkmuseumschiedam.nl/tentoonstelling/samuel-sarmiento/",
+          "credit": "Stedelijk Museum Schiedam (stedelijkmuseumschiedam.nl)",
+          "breedte": 1920,
+          "hoogte": 1080
+        },
+        {
           "url": "https://stedelijkmuseumschiedam.nl/app/uploads/2026/08/Tears-1513-scaled-e1795529359211.jpg",
           "bron": "https://stedelijkmuseumschiedam.nl/tentoonstelling/samuel-sarmiento/",
           "credit": "Stedelijk Museum Schiedam (stedelijkmuseumschiedam.nl)",
@@ -62768,6 +62801,13 @@
           "credit": "Stedelijk Museum Schiedam (stedelijkmuseumschiedam.nl)",
           "breedte": 1707,
           "hoogte": 2010
+        },
+        {
+          "url": "https://stedelijkmuseumschiedam.nl/app/uploads/2026/08/Samuel-Sarmiento-Brazil-B-scaled-1125x405-c-center.jpg",
+          "bron": "https://stedelijkmuseumschiedam.nl/tentoonstelling/samuel-sarmiento/",
+          "credit": "Stedelijk Museum Schiedam (stedelijkmuseumschiedam.nl)",
+          "breedte": 1125,
+          "hoogte": 405
         }
       ],
       "museumkaart_toeslag": {
@@ -62914,11 +62954,25 @@
           "hoogte": 1810
         },
         {
+          "url": "https://stedelijkmuseumschiedam.nl/app/uploads/2026/08/NL_FG_final_12-scaled-1920x1080-c-center.jpg",
+          "bron": "https://stedelijkmuseumschiedam.nl/tentoonstelling/nazif-lopulissa/",
+          "credit": "Stedelijk Museum Schiedam (stedelijkmuseumschiedam.nl)",
+          "breedte": 1920,
+          "hoogte": 1080
+        },
+        {
           "url": "https://stedelijkmuseumschiedam.nl/app/uploads/2026/08/credit_Corentin-Gros-scaled.jpg",
           "bron": "https://stedelijkmuseumschiedam.nl/tentoonstelling/nazif-lopulissa/",
           "credit": "Stedelijk Museum Schiedam (stedelijkmuseumschiedam.nl)",
           "breedte": 1698,
           "hoogte": 2560
+        },
+        {
+          "url": "https://stedelijkmuseumschiedam.nl/app/uploads/2026/08/NL_FG_final_12-scaled-1125x405-c-center.jpg",
+          "bron": "https://stedelijkmuseumschiedam.nl/tentoonstelling/nazif-lopulissa/",
+          "credit": "Stedelijk Museum Schiedam (stedelijkmuseumschiedam.nl)",
+          "breedte": 1125,
+          "hoogte": 405
         }
       ],
       "museumkaart_toeslag": {
@@ -62957,6 +63011,13 @@
           "credit": "Stedelijk Museum Schiedam (stedelijkmuseumschiedam.nl)",
           "breedte": 1966,
           "hoogte": 1311
+        },
+        {
+          "url": "https://stedelijkmuseumschiedam.nl/app/uploads/2026/10/Armoede-154-1125x405-c-center.jpg",
+          "bron": "https://stedelijkmuseumschiedam.nl/nieuws/onzichtbare-pijn-stedelijk-museum-schiedam-maakt-in-2027-tentoonstelling-over-mentale-gezondheid/",
+          "credit": "Stedelijk Museum Schiedam (stedelijkmuseumschiedam.nl)",
+          "breedte": 1125,
+          "hoogte": 405
         }
       ]
     },
@@ -63129,6 +63190,9 @@
       ],
       "fotos": [
         {
+          "url": "https://stedelijkmuseumalkmaar.nl/wp-content/uploads/2026/11/banner-kerk-1024x848.jpg"
+        },
+        {
           "url": "https://stedelijkmuseumalkmaar.nl/wp-content/uploads/2026/11/banner-kerk.jpg",
           "bron": "https://stedelijkmuseumalkmaar.nl/tentoonstelling/gouden-licht-johannes-bosboom/",
           "credit": "Stedelijk Museum Alkmaar (stedelijkmuseumalkmaar.nl)",
@@ -63162,9 +63226,7 @@
       ],
       "fotos": [
         {
-          "url": "https://cdn.sanity.io/images/ku63gn59/production/e424a1f6e48ea8eb4e84b6ca59eeab31576b44ce-8333x5544.jpg?w=2000",
-          "breedte": 2000,
-          "hoogte": 1331
+          "url": "https://cdn.sanity.io/images/ku63gn59/production/e424a1f6e48ea8eb4e84b6ca59eeab31576b44ce-8333x5544.jpg?w=2000"
         }
       ],
       "museumkaart_toeslag": {
@@ -63190,6 +63252,9 @@
       ],
       "fotos": [
         {
+          "url": "https://d3hp7cz1bdz3mr.cloudfront.net/images/_1200x630_crop_center-center_82_none/Merovingische-gouden-hanger.jpg?mtime=1793282761"
+        },
+        {
           "url": "https://img.imageboss.me/jancunen/width/3800/quality:70/images/Merovingische-gouden-hanger.jpg?bossToken=30735cbfbd562161b1ec5db8d7ab8619c46dda93ae95f2f7ad079ebed7d1a5dc",
           "bron": "https://www.museumjancunen.nl/tentoonstellingen/gevonden/",
           "credit": "Museum Jan Cunen (museumjancunen.nl)",
@@ -63205,6 +63270,440 @@
       "bron_bevestigd_op_eigen_site": true,
       "looptijd_tekst": "25 april t/m 19 september 2027",
       "toegevoegd_in": "2026-11-27"
+    },
+    {
+      "id": "more-liefde-en-lust",
+      "museum_id": "more",
+      "titel": "Liefde en lust",
+      "kunstenaars": [
+        "Pat Andrea",
+        "Jeanne Bieruma Oosting",
+        "Rineke Dijkstra",
+        "Pyke Koch",
+        "Lucebert",
+        "Erwin Olaf",
+        "Dick Pieters",
+        "Iris Kensmil"
+      ],
+      "startdatum": "2026-11-29",
+      "einddatum": "2027-05-17",
+      "status": "nieuw",
+      "beschrijving": "Gedichten en 40 Nederlandse kunstwerken uit de afgelopen eeuw (schilderijen, sculpturen, video’s, foto’s en werken op papier) over platonische liefde tot aardse lust, in zes thema’s: Op de liefde!, Eerste liefde, Tuin der lusten, Verlangen en verleiden, Trouw en ontrouw en Verwant, bevriend, geliefd. Te zien in de tuinzaal van MORE Gorssel.",
+      "tags": [
+        "schilderkunst",
+        "poëzie",
+        "hedendaagse_kunst",
+        "fotografie"
+      ],
+      "fotos": [
+        {
+          "url": "https://museummore.gumlet.io/images/Gorssel/Tentoonstellingen/2026-Liefde-en-lust/Ina-van-Zyl-Couple-2008-collectie-AkzoNobel-Art-Foundation-foto-Peter-Cox_2026-10-19-125521_jvpk.jpg?w=2000&q=82",
+          "bron": "https://www.moregorssel.nl/tentoonstellingen/liefde-en-lust",
+          "credit": "Museum MORE (moregorssel.nl)",
+          "beschrijving": "Beeld uit tentoonstelling ‘Liefde en lust’",
+          "breedte": 2000,
+          "hoogte": 1124,
+          "bijschrift": "Beeld uit tentoonstelling ‘Liefde en lust’"
+        }
+      ],
+      "museumkaart_toeslag": {
+        "toeslag": false,
+        "toelichting": "Museumkaart geldig (museum.nl: toegang inbegrepen bij het entreeticket)."
+      },
+      "reserveren": {
+        "nodig": "onbekend",
+        "ticket_url": "https://www.museummore.nl/tickets/",
+        "gecontroleerd_op": "2026-12-04T09:30:00+01:00",
+        "beschikbaarheid": "ticketshop niet uitleesbaar (de datum- en tijdslotkeuze zit achter een bestelstap die zonder browsersessie niet uit te lezen is; zie ticketlink)",
+        "weekenden_gecontroleerd": [
+          "5–6 dec",
+          "12–13 dec",
+          "19–20 dec",
+          "26–27 dec"
+        ]
+      },
+      "bron_url": "https://www.moregorssel.nl/tentoonstellingen/liefde-en-lust",
+      "museumnl_url": "https://www.museum.nl/nl/museum-more/tentoonstelling/liefde-en-lust",
+      "bron_bevestigd_op_eigen_site": true,
+      "looptijd_tekst": "29 november 2026 t/m 17 mei 2027",
+      "toegevoegd_in": "2026-12-04"
+    },
+    {
+      "id": "museum-arnhem-bezieling-ruudt-peters",
+      "museum_id": "museum-arnhem",
+      "titel": "BEZIELING – Ruudt Peters",
+      "kunstenaars": [
+        "Ruudt Peters"
+      ],
+      "startdatum": "2026-11-21",
+      "einddatum": "2027-02-07",
+      "status": "nieuw",
+      "beschrijving": "Ruim vijftig jaar werk van Ruudt Peters (1950), een van de belangrijkste vernieuwers van het hedendaagse kunstsieraad: sieraden, objecten, tekeningen en schetsen, grotendeels van ouder naar nieuwer werk. Te zien in de corridor van Museum Arnhem. Aan het einde staat een grote kobaltblauwe boom met zijn nieuwste werken.",
+      "verhaal_kunstenaar": "Ruudt Peters (1950) gebruikt het sieraad als vertrekpunt om ideeën en verhalen zichtbaar te maken over spiritualiteit, religie, identiteit, seksualiteit, natuur en de relatie tussen mens en universum. Veel van zijn creaties zijn kunstwerken op zichzelf. Museum Arnhem beheert de grootste museale verzameling van zijn werk (bijna honderd objecten).",
+      "tags": [
+        "sieraden",
+        "hedendaagse_kunst",
+        "design"
+      ],
+      "museumkaart_toeslag": {
+        "toeslag": false,
+        "toelichting": "Museumkaart geldig, geen toeslag vermeld."
+      },
+      "reserveren": {
+        "nodig": "niet nodig",
+        "ticket_url": "https://museumarnhem.nl/nl/plan-je-bezoek",
+        "gecontroleerd_op": "2026-12-04T09:30:00+01:00",
+        "beschikbaarheid": "ticketshop niet uitleesbaar (de datum- en tijdslotkeuze zit achter een bestelstap die zonder browsersessie niet uit te lezen is; zie ticketlink)",
+        "weekenden_gecontroleerd": [
+          "5–6 dec",
+          "12–13 dec",
+          "19–20 dec",
+          "26–27 dec"
+        ]
+      },
+      "bron_url": "https://museumarnhem.nl/nl/tentoonstellingen/bezieling",
+      "bron_bevestigd_op_eigen_site": true,
+      "looptijd_tekst": "21 nov. 2026 t/m 7 feb. 2027",
+      "toegevoegd_in": "2026-12-04"
+    },
+    {
+      "id": "museum-arnhem-people-of-the-labyrinths",
+      "museum_id": "museum-arnhem",
+      "titel": "People Of The Labyrinths",
+      "kunstenaars": [
+        "Hans Demoed",
+        "Geert de Rooij"
+      ],
+      "startdatum": "2027-04-24",
+      "einddatum": "2027-10-31",
+      "status": "binnenkort",
+      "beschrijving": "In vijf zalen combineren de modeontwerpen van People of the Labyrinths (Arnhems label, opgericht in 1984) zich met verzamelobjecten en kunstwerken uit hun persoonlijke collectie en de collectie van Museum Arnhem, onder meer van Andy Warhol, Erwin Olaf en Robert Mapplethorpe. Met licht, geluid, geur, muziek en video; inclusief persoonlijke audiotour.",
+      "verhaal_kunstenaar": "Hans Demoed en Geert de Rooij richtten het modelabel in 1984 op in Arnhem. Het groeide uit tot een internationaal gerenommeerd merk dat kunst, mode, design en populaire cultuur combineert; inspiratie halen ze uit natuur, folklore, religie, kunst en popcultuur.",
+      "tags": [
+        "mode",
+        "design",
+        "hedendaagse_kunst"
+      ],
+      "museumkaart_toeslag": {
+        "toeslag": false,
+        "toelichting": "Museumkaart geldig, geen toeslag vermeld."
+      },
+      "reserveren": {
+        "nodig": "niet nodig",
+        "ticket_url": "https://museumarnhem.nl/nl/plan-je-bezoek",
+        "gecontroleerd_op": "2026-12-04T09:30:00+01:00",
+        "beschikbaarheid": "ticketshop niet uitleesbaar (de datum- en tijdslotkeuze zit achter een bestelstap die zonder browsersessie niet uit te lezen is; zie ticketlink)",
+        "weekenden_gecontroleerd": [
+          "5–6 dec",
+          "12–13 dec",
+          "19–20 dec",
+          "26–27 dec"
+        ]
+      },
+      "bron_url": "https://museumarnhem.nl/nl/tentoonstellingen/people-of-the-labyrinths",
+      "bron_bevestigd_op_eigen_site": true,
+      "looptijd_tekst": "24 apr. t/m 31 okt. 2027",
+      "toegevoegd_in": "2026-12-04"
+    },
+    {
+      "id": "museum-arnhem-hoe-hoort-het-eigenlijk-niet-van-strenge-regels-naar-mee",
+      "museum_id": "museum-arnhem",
+      "titel": "Hoe hoort het eigenlijk (niet)? – Van strenge regels naar meer vrijheid",
+      "startdatum": "2026-10-17",
+      "einddatum": "2027-10-02",
+      "status": "lopend",
+      "beschrijving": "Presentatie in het Erfgoedcentrum bij Rozet (Kortestraat 16, Arnhem) over hoe Arnhemse mannen en vrouwen vanaf de negentiende eeuw te maken kregen met regels over gedrag en uiterlijk, en zich daartegen verzetten: portretten, tekeningen, modeaccessoires, foto’s en film, met verhalen over de vrouwenkiesrechtbeweging, Betsy Perk en Dolle Mina.",
+      "tags": [
+        "geschiedenis",
+        "mode",
+        "vrouwen"
+      ],
+      "museumkaart_toeslag": {
+        "toeslag": false,
+        "toelichting": "Gratis te bezoeken in het Erfgoedcentrum bij Rozet (volgens Rozet en Museum Arnhem)."
+      },
+      "bron_url": "https://www.museumarnhem.nl/nl/tentoonstellingen/hoe-hoort-het-eigenlijk-niet",
+      "bron_bevestigd_op_eigen_site": true,
+      "looptijd_tekst": "17 okt. 2026 t/m 2 okt. 2027",
+      "toegevoegd_in": "2026-12-04"
+    },
+    {
+      "id": "fundatie-pixel-waves-een-gevel-in-beweging",
+      "museum_id": "fundatie",
+      "titel": "Pixel Waves – een gevel in beweging",
+      "kunstenaars": [
+        "Miguel Chevalier"
+      ],
+      "startdatum": "2026-12-10",
+      "einddatum": "2026-12-24",
+      "status": "binnenkort",
+      "beschrijving": "Van 10 tot en met 24 december projecteert Miguel Chevalier bewegende digitale composities op de neoclassicistische gevel van Museum de Fundatie in Zwolle (dagelijks van 18:00 tot 00:00 uur). Grote golven van licht en kleur uit eenvoudige geometrische vormen; speciaal ontwikkeld als aanvulling op Digital by Nature. Onthulling op donderdag 10 december.",
+      "verhaal_kunstenaar": "In Digital by Nature neemt pionier van de digitale kunst Miguel Chevalier je mee in een wereld waar technologie en natuur elkaar ontmoeten en (verrassend genoeg) versterken. Veel werken in de tentoonstelling zijn interactief. Algoritmen genereren beelden die voortdurend veranderen, mede door de bewegingen van bezoekers. Muziek, beweging en beeld vloeien samen.",
+      "tags": [
+        "nieuwe media",
+        "installatie",
+        "hedendaagse_kunst"
+      ],
+      "fotos": [
+        {
+          "url": "https://museumdefundatie.nl/sites/default/files/styles/gallery/public/2026-10/Seoul_Meta-Nature-AI-%281%29.jpg?itok=FP3vs_t_"
+        },
+        {
+          "url": "https://museumdefundatie.nl/sites/default/files/styles/gallery/public/2026-10/London_Origin-of-the-World-Bubble-%282%29.jpg?itok=2-2LYRfD"
+        },
+        {
+          "url": "https://museumdefundatie.nl/sites/default/files/styles/gallery/public/2026-10/Mexico-City_Museo-de-Bellas-Artes-%281%29.jpg?h=c0a94b82&itok=qHzSFui8"
+        }
+      ],
+      "bron_url": "https://museumdefundatie.nl/nl/te-zien/pixel-waves",
+      "bron_bevestigd_op_eigen_site": true,
+      "looptijd_tekst": "10 t/m 24 december 2026, dagelijks 18:00–00:00",
+      "toegevoegd_in": "2026-12-04"
+    },
+    {
+      "id": "stedelijk-in-situ-3",
+      "museum_id": "stedelijk",
+      "titel": "IN SITU #3",
+      "status": "binnenkort",
+      "beschrijving": "Derde editie van de serie IN SITU, waarin een jonge generatie kunstenaars de mezzanine van de nieuwbouw als experimenteerruimte gebruikt (eerder Nora Turato en Farida Sedoc). De deelnemende kunstenaar wordt nog aangekondigd.",
+      "tags": [
+        "hedendaagse_kunst",
+        "installatie"
+      ],
+      "museumkaart_toeslag": {
+        "toeslag": false,
+        "toelichting": "Museumkaart geldig (museum)."
+      },
+      "bron_url": "https://www.stedelijk.nl/nl/tentoonstellingen/in-situ-3",
+      "bron_bevestigd_op_eigen_site": true,
+      "looptijd_tekst": "vanaf april/mei 2027",
+      "toegevoegd_in": "2026-12-04"
+    },
+    {
+      "id": "discovery-museum-aan-tafel",
+      "museum_id": "discovery-museum",
+      "titel": "Aan Tafel!",
+      "startdatum": "2026-12-11",
+      "einddatum": "2027-03-28",
+      "status": "binnenkort",
+      "beschrijving": "Maak een smakelijke reis door 175 jaar Limburgse eet- en drinkcultuur en ontdek hoe wetenschap en techniek ons eten en onze tafelgewoontes hebben veranderd. Bewonder bijzondere serviezen en beleef verrassende verhalen over voedsel, gezondheid en samen genieten aan tafel.",
+      "tags": [
+        "geschiedenis",
+        "wetenschap & natuur"
+      ],
+      "fotos": [
+        {
+          "url": "https://cdn.museum.nl/assets/dade3ce5-d16e-4cd0-be55-5d6bf1385a99?w=1200&c=963edfc6bc7b7299d80ff7135e894436ea55e1f8d568a3b563a69e1b09e9b970",
+          "bron": "https://www.museum.nl/nl/discovery-museum/tentoonstelling/aan-tafel",
+          "credit": "Discovery Museum (museum.nl)",
+          "beschrijving": "Beeld uit tentoonstelling ‘Aan Tafel!’",
+          "breedte": 1200,
+          "hoogte": 800,
+          "bijschrift": "Beeld uit tentoonstelling ‘Aan Tafel!’"
+        }
+      ],
+      "museumkaart_toeslag": {
+        "toeslag": false,
+        "toelichting": "Museumkaart geldig, geen toeslag vermeld (museum.nl)."
+      },
+      "bron_url": "https://www.museum.nl/nl/discovery-museum/tentoonstelling/aan-tafel",
+      "museumnl_url": "https://www.museum.nl/nl/discovery-museum/tentoonstelling/aan-tafel",
+      "bron_bevestigd_op_eigen_site": false,
+      "looptijd_tekst": "11-12-2026 t/m 28-03-2027",
+      "toegevoegd_in": "2026-12-04"
+    },
+    {
+      "id": "kempenmuseum-de-kempen-begint-hier",
+      "museum_id": "kempenmuseum",
+      "titel": "De Kempen begint hier",
+      "startdatum": "2026-12-12",
+      "status": "binnenkort",
+      "beschrijving": "Ontdek vijf eeuwen leven op schrale grond in het vernieuwde Kempenmuseum.",
+      "tags": [
+        "geschiedenis",
+        "regio"
+      ],
+      "fotos": [
+        {
+          "url": "https://cdn.museum.nl/assets/2640eee0-6428-4f0a-8867-7a91808e1b4e?w=1200&x=24&y=174&cropWidth=7472&cropHeight=3736&c=3602dba67d155c302f6799312454787ed5604785e3267db7ab2248e157ae2ab9",
+          "bron": "https://www.museum.nl/nl/kempenmuseum/tentoonstelling/de-kempen-begint-hier",
+          "credit": "Kempenmuseum (museum.nl)",
+          "beschrijving": "Beeld uit tentoonstelling ‘De Kempen begint hier’",
+          "breedte": 1200,
+          "hoogte": 600,
+          "bijschrift": "Beeld uit tentoonstelling ‘De Kempen begint hier’"
+        }
+      ],
+      "museumkaart_toeslag": {
+        "toeslag": false,
+        "toelichting": "Museumkaart geldig, geen toeslag vermeld (museum.nl)."
+      },
+      "bron_url": "https://www.museum.nl/nl/kempenmuseum/tentoonstelling/de-kempen-begint-hier",
+      "museumnl_url": "https://www.museum.nl/nl/kempenmuseum/tentoonstelling/de-kempen-begint-hier",
+      "bron_bevestigd_op_eigen_site": false,
+      "looptijd_tekst": "12-12-2026 (einddatum niet vermeld)",
+      "toegevoegd_in": "2026-12-04"
+    },
+    {
+      "id": "museum-de-zwarte-tulp-winterwonderland-vroegbloeiers-in-het-prentenkab",
+      "museum_id": "museum-de-zwarte-tulp",
+      "titel": "Winterwonderland – vroegbloeiers in het prentenkabinet",
+      "startdatum": "2026-12-01",
+      "einddatum": "2027-03-21",
+      "status": "nieuw",
+      "beschrijving": "In deze selectie van botanische tekeningen uit de CollectieNieuwenhuis worden prenten van vroegbloeiers getoond.",
+      "tags": [
+        "tekenkunst",
+        "natuur"
+      ],
+      "fotos": [
+        {
+          "url": "https://cdn.museum.nl/assets/50c8649c-a0f0-43e3-b8b4-b5f362297f90?w=1200&c=e6fdc89930e8348a8506125b4e341026579277ba9ec7c0653c58414cd89045ac",
+          "bron": "https://www.museum.nl/nl/museum-de-zwarte-tulp/tentoonstelling/winterwonderland-vroegbloeiers-in-het-prentenkabinet",
+          "credit": "Museum De Zwarte Tulp (museum.nl)",
+          "beschrijving": "Beeld uit tentoonstelling ‘Winterwonderland – vroegbloeiers in het prentenkabinet’",
+          "breedte": 945,
+          "hoogte": 1375,
+          "bijschrift": "Beeld uit tentoonstelling ‘Winterwonderland – vroegbloeiers in het prentenkabinet’"
+        }
+      ],
+      "museumkaart_toeslag": {
+        "toeslag": false,
+        "toelichting": "Museumkaart geldig, geen toeslag vermeld (museum.nl)."
+      },
+      "bron_url": "https://www.museum.nl/nl/museum-de-zwarte-tulp/tentoonstelling/winterwonderland-vroegbloeiers-in-het-prentenkabinet",
+      "museumnl_url": "https://www.museum.nl/nl/museum-de-zwarte-tulp/tentoonstelling/winterwonderland-vroegbloeiers-in-het-prentenkabinet",
+      "bron_bevestigd_op_eigen_site": false,
+      "looptijd_tekst": "01-12-2026 t/m 21-03-2027",
+      "toegevoegd_in": "2026-12-04"
+    },
+    {
+      "id": "nationaal-gevangenismuseum-samenleven-op-de-rand-van-de-maatschappij",
+      "museum_id": "nationaal-gevangenismuseum",
+      "titel": "Samenleven op de rand van de maatschappij",
+      "startdatum": "2026-12-10",
+      "status": "binnenkort",
+      "beschrijving": "Beleef de geschiedenis van Veenhuizen bij de tentoonstelling Naar Veenhuizen – Samenleven op de rand van de Maatschappij. Dit historische pand is vanaf de 19e eeuw het onderkomen geweest van verschillende groepen mensen die zich aan de rand van de samenleving bevonden.",
+      "tags": [
+        "geschiedenis"
+      ],
+      "fotos": [
+        {
+          "url": "https://cdn.museum.nl/assets/f537a263-85ac-46d5-b2cb-707695ed34a6?w=1200&c=316af2ffad4864ed8e22a8c4a0ec6ca57ef054f485d7a676ae1bcce983b5a295",
+          "bron": "https://www.museum.nl/nl/nationaal-gevangenismuseum/tentoonstelling/samenleven-op-de-rand-van-de-maatschappij",
+          "credit": "Nationaal Gevangenismuseum (museum.nl)",
+          "beschrijving": "Beeld uit tentoonstelling ‘Samenleven op de rand van de maatschappij’",
+          "breedte": 1200,
+          "hoogte": 600,
+          "bijschrift": "Beeld uit tentoonstelling ‘Samenleven op de rand van de maatschappij’"
+        }
+      ],
+      "museumkaart_toeslag": {
+        "toeslag": false,
+        "toelichting": "Museumkaart geldig, geen toeslag vermeld (museum.nl)."
+      },
+      "bron_url": "https://www.museum.nl/nl/nationaal-gevangenismuseum/tentoonstelling/samenleven-op-de-rand-van-de-maatschappij",
+      "museumnl_url": "https://www.museum.nl/nl/nationaal-gevangenismuseum/tentoonstelling/samenleven-op-de-rand-van-de-maatschappij",
+      "bron_bevestigd_op_eigen_site": false,
+      "looptijd_tekst": "10-12-2026 (einddatum niet vermeld)",
+      "toegevoegd_in": "2026-12-04"
+    },
+    {
+      "id": "purmerends-museum-lotti-van-der-gaag-in-beeld",
+      "museum_id": "purmerends-museum",
+      "titel": "Lotti van der Gaag in Beeld",
+      "startdatum": "2026-11-06",
+      "einddatum": "2027-04-11",
+      "status": "nieuw",
+      "beschrijving": "Het Purmerends Museum presenteert dit najaar een tentoonstelling met werk van beeldhouwer, tekenaar en schilder Lotti van der Gaag.",
+      "tags": [
+        "beeldhouwkunst",
+        "tekenkunst"
+      ],
+      "fotos": [
+        {
+          "url": "https://cdn.museum.nl/assets/e5d00e10-6891-4f42-afe7-8e45c012b676?w=1200&c=2d9c1e3eb45e09e63aec68057cda3a5756d5646a360e2d15b83e8593278ccf4d",
+          "bron": "https://www.museum.nl/nl/purmerends-museum/tentoonstelling/lotti-van-der-gaag-in-beeld",
+          "credit": "Purmerends Museum (museum.nl)",
+          "beschrijving": "Beeld uit tentoonstelling ‘Lotti van der Gaag in Beeld’",
+          "breedte": 1200,
+          "hoogte": 997,
+          "bijschrift": "Beeld uit tentoonstelling ‘Lotti van der Gaag in Beeld’"
+        }
+      ],
+      "museumkaart_toeslag": {
+        "toeslag": false,
+        "toelichting": "Museumkaart geldig, geen toeslag vermeld (museum.nl)."
+      },
+      "bron_url": "https://www.museum.nl/nl/purmerends-museum/tentoonstelling/lotti-van-der-gaag-in-beeld",
+      "museumnl_url": "https://www.museum.nl/nl/purmerends-museum/tentoonstelling/lotti-van-der-gaag-in-beeld",
+      "bron_bevestigd_op_eigen_site": false,
+      "looptijd_tekst": "06-11-2026 t/m 11-04-2027",
+      "toegevoegd_in": "2026-12-04"
+    },
+    {
+      "id": "stadsmuseum-veenendaal-geert-jan-jansen-meesterschilder",
+      "museum_id": "stadsmuseum-veenendaal",
+      "titel": "Geert Jan Jansen – Meesterschilder",
+      "startdatum": "2026-12-12",
+      "einddatum": "2027-06-12",
+      "status": "binnenkort",
+      "beschrijving": "Stadsmuseum Veenendaal presenteert de tentoonstelling Geert Jan Jansen – Meesterschilder. Deze tentoonstelling brengt vijftig jaar kunstenaarschap samen en laat zien hoe Jansen zich heeft ontwikkeld tot de meesterschilder die hij vandaag is.",
+      "tags": [
+        "schilderkunst"
+      ],
+      "fotos": [
+        {
+          "url": "https://cdn.museum.nl/assets/4f58ebf5-ed08-46c8-b8ba-f718f2fb0453?w=1200&x=1800&y=0&cropWidth=8400&cropHeight=4200&c=051a24888a265a40c217a40c9f11fb3814250cc56dbfd086214ed14ae6495272",
+          "bron": "https://www.museum.nl/nl/stadsmuseum-veenendaal/tentoonstelling/geert-jan-jansen-meesterschilder",
+          "credit": "Stadsmuseum Veenendaal (museum.nl)",
+          "beschrijving": "Beeld uit tentoonstelling ‘Geert Jan Jansen – Meesterschilder’",
+          "breedte": 1200,
+          "hoogte": 600,
+          "bijschrift": "Beeld uit tentoonstelling ‘Geert Jan Jansen – Meesterschilder’"
+        }
+      ],
+      "museumkaart_toeslag": {
+        "toeslag": false,
+        "toelichting": "Museumkaart geldig, geen toeslag vermeld (museum.nl)."
+      },
+      "bron_url": "https://www.museum.nl/nl/stadsmuseum-veenendaal/tentoonstelling/geert-jan-jansen-meesterschilder",
+      "museumnl_url": "https://www.museum.nl/nl/stadsmuseum-veenendaal/tentoonstelling/geert-jan-jansen-meesterschilder",
+      "bron_bevestigd_op_eigen_site": false,
+      "looptijd_tekst": "12-12-2026 t/m 12-06-2027",
+      "toegevoegd_in": "2026-12-04"
+    },
+    {
+      "id": "volendams-museum-onderbroken-tijd",
+      "museum_id": "volendams-museum",
+      "titel": "Onderbroken Tijd",
+      "startdatum": "2026-12-02",
+      "einddatum": "2027-01-03",
+      "status": "nieuw",
+      "beschrijving": "Een aangrijpende tentoonstelling over de Nieuwjaarsbrand van 2001, die diepe sporen naliet in Volendam. Aan de hand van zeven persoonlijke verhalen ontdekken bezoekers de impact van deze ingrijpende gebeurtenis, maar ook de bijzondere kracht van saamhorigheid, veerkracht en hoop.",
+      "tags": [
+        "geschiedenis"
+      ],
+      "fotos": [
+        {
+          "url": "https://cdn.museum.nl/assets/de87ea64-6a84-4f0f-bee5-0aab447f8035?w=1200&c=83af76b02ca58747e6b13f75ed00ecb440f30e1ae0f061f695b4a5e27711873c",
+          "bron": "https://www.museum.nl/nl/volendams-museum/tentoonstelling/onderbroken-tijd",
+          "credit": "Volendams Museum (museum.nl)",
+          "beschrijving": "Beeld uit tentoonstelling ‘Onderbroken Tijd’",
+          "breedte": 1200,
+          "hoogte": 662,
+          "bijschrift": "Beeld uit tentoonstelling ‘Onderbroken Tijd’"
+        }
+      ],
+      "museumkaart_toeslag": {
+        "toeslag": false,
+        "toelichting": "Museumkaart geldig, geen toeslag vermeld (museum.nl)."
+      },
+      "bron_url": "https://www.museum.nl/nl/volendams-museum/tentoonstelling/onderbroken-tijd",
+      "museumnl_url": "https://www.museum.nl/nl/volendams-museum/tentoonstelling/onderbroken-tijd",
+      "bron_bevestigd_op_eigen_site": false,
+      "looptijd_tekst": "02-12-2026 t/m 03-01-2027",
+      "toegevoegd_in": "2026-12-04"
     }
   ]
 }
